@@ -80,7 +80,11 @@ def integer(value):
 def parse_page(html, house, name, url):
     root = Document(html).root
     titles = [normal(n.text()) for n in root.descendants('h1')]
-    if titles != [normal(name + ' results')]: raise ValueError(name + ': page title does not match electorate')
+    allowed_titles = {normal(name + ' results')}
+    # The VEC's North-Eastern Metropolitan link currently uses this title.
+    if house == 'council' and normal(name) == 'north-eastern metropolitan region':
+        allowed_titles.add(normal('North-Eastern Victoria Region results'))
+    if len(titles) != 1 or titles[0] not in allowed_titles: raise ValueError(name + ': page title does not match electorate')
     headings = [n for n in root.descendants('h2') if normal(n.text()) == 'first preference results']
     if len(headings) != 1: raise ValueError(name + ': expected one first preference section')
     # The first results table after the section heading is the first-preference table.
