@@ -49,6 +49,17 @@ function partyEntries(){
   }
   return [...grouped.values()].sort((a,b)=>b.entries.reduce((sum,r)=>sum+r.votes,0)-a.entries.reduce((sum,r)=>sum+r.votes,0)||a.label.localeCompare(b.label));
 }
+function renderSummary(){
+  const entries=partyEntries();
+  const totalFor=independent=>entries.filter(p=>p.independent===independent).reduce((sum,p)=>sum+p.entries.reduce((amount,r)=>amount+voteValue(r,r.chamber),0),0);
+  const parties=totalFor(false),independents=totalFor(true);
+  $('#summary-total').textContent=money(parties+independents);
+  $('#summary-parties').textContent=money(parties);
+  $('#summary-independent').textContent=money(independents);
+  const contests=Object.values(results.houses).flatMap(h=>h.contests);
+  const unavailable=contests.filter(c=>c.unavailable).length,stale=contests.filter(c=>c.stale).length;
+  $('#summary-note').textContent='Estimates apply the 4% threshold to reported entries. Council groups without an identified affiliation are excluded; named joint groups are included with parties. Actual entitlements depend on final eligibility and expenditure.'+(unavailable?` ${unavailable} electorate results unavailable.`:'')+(stale?` ${stale} electorate results use previous data.`:'');
+}
 function renderParties(){
   if(!results)return;
   const independentView=activeView==='independent';
@@ -103,4 +114,4 @@ function restoreLocation(){
 }
 window.addEventListener('popstate',restoreLocation);
 
-async function init(){try{let [a,c,r]=await Promise.all(['data/state_assembly_2022.geojson','data/state_council_2022.geojson','data/results.json'].map(async u=>{let res=await fetch(u,{cache:'no-cache'});if(!res.ok)throw Error(u);return res.json()}));maps={assembly:a,council:c};results=r;$('#status').textContent=r.sample?'VEC test data':'Progressive results';$('#updated').textContent='Updated '+new Date(r.generatedAt).toLocaleString('en-AU',{timeZone:'Australia/Melbourne',dateStyle:'medium',timeStyle:'short'})+' Melbourne time';restoreLocation()}catch(e){$('#status').textContent='Data unavailable';$('#updated').textContent='Check back later';$('#detail').textContent='Unable to load the map or results. Serve this site over HTTP and check the data files.';console.error(e)}}init();
+async function init(){try{let [a,c,r]=await Promise.all(['data/state_assembly_2022.geojson','data/state_council_2022.geojson','data/results.json'].map(async u=>{let res=await fetch(u,{cache:'no-cache'});if(!res.ok)throw Error(u);return res.json()}));maps={assembly:a,council:c};results=r;$('#status').textContent=r.sample?'VEC test data':'Progressive results';$('#updated').textContent='Updated '+new Date(r.generatedAt).toLocaleString('en-AU',{timeZone:'Australia/Melbourne',dateStyle:'medium',timeStyle:'short'})+' Melbourne time';renderSummary();restoreLocation()}catch(e){$('#status').textContent='Data unavailable';$('#updated').textContent='Check back later';$('#detail').textContent='Unable to load the map or results. Serve this site over HTTP and check the data files.';$('#summary-note').textContent='Summary unavailable: unable to load results.';console.error(e)}}init();
