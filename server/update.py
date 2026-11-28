@@ -168,7 +168,7 @@ def sync_git():
 
 def main():
     parser = argparse.ArgumentParser(description='Collect public VEC 2026 results pages')
-    parser.add_argument('--interval', type=int, default=300); parser.add_argument('--once', action='store_true'); parser.add_argument('--push', action='store_true')
+    parser.add_argument('--interval', type=int, default=150); parser.add_argument('--once', action='store_true'); parser.add_argument('--push', action='store_true')
     args = parser.parse_args()
     if args.interval < 60: parser.error('Interval must be at least 60 seconds')
     while True:
