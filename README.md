@@ -25,7 +25,7 @@ Push the project to a GitHub repository. Configure a Pages workflow to upload `s
 
 ## Interpretation
 
-Figures multiply counted first preferences by the indexed 2026–27 rates ($7.70 Assembly, $3.84 Council). They are **indicative vote values**, not payments or confirmed entitlements: 4%/election eligibility, candidate allocation, audited expenditure, advances and other adjustments are not calculated. Council group votes cannot safely be attributed to particular eligible candidates or parties solely from group totals. Independent candidates are shown individually. The VEC states its funding guidance is under review. See the links in the dashboard and verify the law and rates before relying on these estimates.
+Figures show $0 for entries below 4% of formal first preferences and multiply votes for entries at or above 4% by the indexed 2026–27 rates ($7.70 Assembly, $3.84 Council). They are **indicative vote values**, not payments or confirmed entitlements: 4%/election eligibility, candidate allocation, audited expenditure, advances and other adjustments are not calculated. Council group votes cannot safely be attributed to particular eligible candidates or parties solely from group totals. Independent candidates are shown individually. The VEC states its funding guidance is under review. See the links in the dashboard and verify the law and rates before relying on these estimates.
 
 Boundary data: Victorian Electoral Commission 2022 geospatial JSON, linked from its [2026 feed page](https://www.vec.vic.gov.au/about-us/media/2026-results-data-feed). Results: the public VEC results pages linked above.
 
