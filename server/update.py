@@ -17,6 +17,10 @@ INDEXES = {'assembly': BASE + '/results/2026-results/district-election-page',
            'council': BASE + '/results/2026-results/region-election-page'}
 USER_AGENT = 'VictoriaFundingExplorer/1.0 (public election results dashboard)'
 
+def log(message):
+    timestamp = datetime.datetime.now().astimezone().strftime('%Y-%m-%d %H:%M:%S %Z')
+    print(f'[{timestamp}] {message}', flush=True)
+
 class Node:
     def __init__(self, tag='', attrs=()):
         self.tag, self.attrs, self.children = tag, dict(attrs), []
@@ -132,14 +136,14 @@ def collect():
                 name, url = pending[future]
                 try: contests.append(parse_page(future.result(), house, name, url))
                 except Exception as error:
-                    print(f'{name}: {error}', flush=True)
+                    log(f'{name}: {error}')
                     previous = next((c for c in prior.get('houses', {}).get(house, {}).get('contests', []) if normal(c['name']) == normal(name) and c.get('rows')), None)
                     if previous:
                         previous = dict(previous); previous['stale'] = True; contests.append(previous)
                     else:
                         contests.append({'name': name, 'url': url, 'unavailable': True, 'rows': []})
         houses[house] = {'contests': sorted(contests, key=lambda c: c['name'])}
-        print(f'{house}: {len(contests)} pages parsed', flush=True)
+        log(f'{house}: {len(contests)} pages parsed')
     return {'generatedAt': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'sample': False, 'source': 'VEC public results pages', 'houses': houses}
 
 def publish(data, push):
@@ -150,7 +154,7 @@ def publish(data, push):
         OUT.parent.mkdir(parents=True, exist_ok=True)
         tmp = OUT.with_suffix('.tmp'); tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2)+'\n', encoding='utf-8'); tmp.replace(OUT)
     if push: sync_git()
-    print('Updated results' if changed else 'No changes', flush=True)
+    log('Updated results' if changed else 'No changes')
 
 def sync_git():
     # Include tracked edits, new files and deletions, respecting .gitignore.
@@ -171,10 +175,10 @@ def main():
         started = time.monotonic()
         try: publish(collect(), args.push)
         except Exception as error:
-            print('Update failed:', error, flush=True)
+            log(f'Update failed: {error}')
             if args.push:
                 try: sync_git()
-                except Exception as sync_error: print('Git sync failed:', sync_error, flush=True)
+                except Exception as sync_error: log(f'Git sync failed: {sync_error}')
             if args.once: raise
         if args.once: break
         time.sleep(max(0, args.interval - (time.monotonic() - started)))
