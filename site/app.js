@@ -31,17 +31,18 @@ map.addEventListener('pointerdown',e=>{if(e.button!==0)return;if(zoomFrame!==nul
 map.addEventListener('pointermove',e=>{if(!dragging)return;const box=map.getBoundingClientRect();if(Math.hypot(e.clientX-dragging.startX,e.clientY-dragging.startY)>4)moved=true;if(moved){view.x-=(e.clientX-dragging.x)*view.w/box.width;view.y-=(e.clientY-dragging.y)*view.h/box.height;clampView();updateView()}dragging.x=e.clientX;dragging.y=e.clientY});
 map.addEventListener('pointerup',e=>{dragging=null;if(e.target.hasPointerCapture(e.pointerId))e.target.releasePointerCapture(e.pointerId)});map.addEventListener('pointercancel',()=>{dragging=null});
 
-let partySelection='';
+let partySelection='',activeView='electorate';
 function partyEntries(){
   const grouped=new Map();
   for(const [chamber,data] of Object.entries(results.houses)) for(const contest of data.contests){
     if(contest.unavailable)continue;
     for(const row of contest.rows){
       const independent=chamber==='assembly' && /^(independent|independent candidate)$/i.test(row.party.trim());
+      if(chamber==='council' && /^group\s+[a-z]+$/i.test(row.party.trim()))continue;
       const label=independent ? `${row.name} (Independent)` : row.party.trim();
       if(!label)continue;
       const id=(independent?'candidate:':'group:')+label.toLocaleLowerCase();
-      if(!grouped.has(id))grouped.set(id,{id,label,entries:[]});
+      if(!grouped.has(id))grouped.set(id,{id,label,independent,entries:[]});
       grouped.get(id).entries.push({chamber,contest:contest.name,stale:!!contest.stale,...row});
     }
   }
@@ -49,43 +50,53 @@ function partyEntries(){
 }
 function renderParties(){
   if(!results)return;
-  const parties=partyEntries(),query=$('#party-search').value.trim().toLocaleLowerCase();
+  const independentView=activeView==='independent';
+  const parties=partyEntries().filter(p=>p.independent===independentView),query=$('#party-search').value.trim().toLocaleLowerCase();
+  $('#party-eyebrow').textContent=independentView?'EXPLORE BY INDEPENDENT':'EXPLORE BY PARTY';
+  $('#party-heading').textContent=independentView?'First preferences by independent':'First preferences by party';
+  $('#party-intro').textContent=independentView?'Choose an independent candidate to see their reported votes.':'Choose a party or named joint group to see reported votes across Victoria.';
+  $('#party-search-label').textContent=independentView?'Search independents':'Search parties';
+  $('#party-search').placeholder=independentView?'Search independents':'Search parties';
+  $('#party-list').setAttribute('aria-label',independentView?'Independent candidates':'Parties and named joint groups');
+  $('#party-view').setAttribute('aria-label',independentView?'Results by independent':'Results by party');
+  $('#party-note').textContent=independentView?'Independent Assembly candidates are listed individually. The Council page reports group totals, so individual independents cannot be identified reliably here. Entries below 4% are shown as $0; values remain indicative.':'Names are grouped as reported by the VEC. Named Council joint groups are shown together; their votes are not split between parties. Council groups without a party name are excluded because their affiliation is not identified. Entries below 4% are shown as $0; values remain indicative.';
   const shown=parties.filter(p=>p.label.toLocaleLowerCase().includes(query));
-  $('#party-list').innerHTML=shown.length?shown.map(p=>`<button type="button" class="party-choice ${p.id===partySelection?'active':''}" data-party="${esc(p.id)}" aria-pressed="${p.id===partySelection}"><span>${esc(p.label)}</span><span>${number(p.entries.reduce((sum,r)=>sum+r.votes,0))} votes</span></button>`).join(''):'<p>No matching parties or groups.</p>';
+  $('#party-list').innerHTML=shown.length?shown.map(p=>`<button type="button" class="party-choice ${p.id===partySelection?'active':''}" data-party="${esc(p.id)}" aria-pressed="${p.id===partySelection}"><span>${esc(p.label)}</span><span>${number(p.entries.reduce((sum,r)=>sum+r.votes,0))} votes</span></button>`).join(''):(independentView?'<p>No matching independents.</p>':'<p>No matching parties.</p>');
   document.querySelectorAll('[data-party]').forEach(b=>b.onclick=()=>{partySelection=b.dataset.party;renderParties();saveLocation()});
   const party=parties.find(p=>p.id===partySelection);
-  if(!party){$('#party-detail').innerHTML='<h3>Choose a party or group</h3><p>See the reported vote value for each district or region.</p>';return}
+  if(!party){$('#party-detail').innerHTML=independentView?'<h3>Choose an independent</h3><p>See their reported vote value.</p>':'<h3>Choose a party or group</h3><p>See the reported vote value for each district or region.</p>';return}
   let total=party.entries.reduce((sum,r)=>sum+r.votes,0), value=party.entries.reduce((sum,r)=>sum+voteValue(r,r.chamber),0);
   const missing=Object.values(results.houses).flatMap(h=>h.contests).filter(c=>c.unavailable).length;
-  $('#party-detail').innerHTML=`<p class="eyebrow">PARTY / GROUP</p><h3>${esc(party.label)}</h3><p>${number(total)} reported first preference votes across ${number(party.entries.length)} district or region entries.</p><div class="stat"><small>INDICATIVE VALUE OF REPORTED VOTES</small><strong>${money(value)}</strong><small>Subject to final eligibility and expenditure limits</small></div>${missing?`<p>${number(missing)} electorate results unavailable and excluded from these totals.</p>`:''}${['assembly','council'].map(chamber=>{const entries=party.entries.filter(r=>r.chamber===chamber).sort((a,b)=>b.votes-a.votes||a.contest.localeCompare(b.contest));if(!entries.length)return '';return `<h4>${chamber==='assembly'?'Legislative Assembly districts':'Legislative Council regions'}</h4>${entries.map(r=>`<div class="row"><div class="rowtop"><span>${esc(r.contest)}</span><span>${money(voteValue(r,chamber))}</span></div><small>${number(r.votes)} votes &middot; ${r.percent.toFixed(1)}% of formal votes &middot; ${r.percent>=4?'4% threshold reached':'below 4% threshold'}${r.stale?' &middot; previous results':''}</small></div>`).join('')}`}).join('')}`;
+  $('#party-detail').innerHTML=`<p class="eyebrow">${independentView?'INDEPENDENT':'PARTY / GROUP'}</p><h3>${esc(party.label)}</h3><p>${number(total)} reported first preference votes across ${number(party.entries.length)} district or region entries.</p><div class="stat"><small>INDICATIVE VALUE OF REPORTED VOTES</small><strong>${money(value)}</strong><small>Subject to final eligibility and expenditure limits</small></div>${missing?`<p>${number(missing)} electorate results unavailable and excluded from these totals.</p>`:''}${['assembly','council'].map(chamber=>{const entries=party.entries.filter(r=>r.chamber===chamber).sort((a,b)=>b.votes-a.votes||a.contest.localeCompare(b.contest));if(!entries.length)return '';return `<h4>${chamber==='assembly'?'Legislative Assembly districts':'Legislative Council regions'}</h4>${entries.map(r=>`<div class="row"><div class="rowtop"><span>${esc(r.contest)}</span><span>${money(voteValue(r,chamber))}</span></div><small>${number(r.votes)} votes &middot; ${r.percent.toFixed(1)}% of formal votes &middot; ${r.percent>=4?'4% threshold reached':'below 4% threshold'}${r.stale?' &middot; previous results':''}</small></div>`).join('')}`}).join('')}`;
 }
 document.querySelectorAll('[data-view]').forEach(button=>button.addEventListener('click',()=>{
-  const chosen=button.dataset.view;
+  const chosen=button.dataset.view;activeView=chosen;
   document.querySelectorAll('[data-view]').forEach(b=>{const active=b===button;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});
-  $('#electorate-view').hidden=chosen!=='electorate';$('#party-view').hidden=chosen!=='party';
-  if(chosen==='party')renderParties();saveLocation();
+  $('#electorate-view').hidden=chosen!=='electorate';$('#party-view').hidden=chosen==='electorate';
+  if(chosen!=='electorate'){ $('#party-search').value='';renderParties() }saveLocation();
 }));
 $('#party-search').addEventListener('input',renderParties);
 
 function saveLocation(){
   const url=new URL(window.location.href);
-  const partyView=!$('#party-view').hidden;
+  const partyView=activeView!=='electorate';
   for(const key of ['view','house','electorate','party'])url.searchParams.delete(key);
-  if(partyView){url.searchParams.set('view','party');if(partySelection)url.searchParams.set('party',partySelection)}
+  if(partyView){url.searchParams.set('view',activeView);if(partyEntries().some(p=>p.id===partySelection&&p.independent===(activeView==='independent')))url.searchParams.set('party',partySelection)}
   else {url.searchParams.set('view','electorate');url.searchParams.set('house',house);if(selected)url.searchParams.set('electorate',selected)}
   if(url.href!==location.href)history.pushState(null,'',url);
 }
 function restoreLocation(){
   if(!results)return;
-  const params=new URLSearchParams(location.search),partyView=params.get('view')==='party';
+  const params=new URLSearchParams(location.search);activeView=['party','independent'].includes(params.get('view'))?params.get('view'):'electorate';const partyView=activeView!=='electorate';
   const requestedHouse=params.get('house');house=requestedHouse==='council'?'council':'assembly';
   const names=maps[house].features.map(f=>f.properties[house==='assembly'?'district_label':'region_label']);
   selected=names.find(n=>key(n)===key(params.get('electorate')||''))||'';
   partySelection=partyEntries().some(p=>p.id===params.get('party'))?params.get('party'):'';
+  if(activeView==='party'&&partySelection.startsWith('candidate:'))activeView='independent';
   view={x:0,y:0,w:800,h:440};displayedView={...view};
   document.querySelectorAll('[data-house]').forEach(b=>b.classList.toggle('active',b.dataset.house===house));
   $('#maptitle').textContent=house==='assembly'?'Lower house districts':'Upper house regions';
-  document.querySelectorAll('[data-view]').forEach(b=>{const active=b.dataset.view===(partyView?'party':'electorate');b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});
+  document.querySelectorAll('[data-view]').forEach(b=>{const active=b.dataset.view===activeView;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});
   $('#electorate-view').hidden=partyView;$('#party-view').hidden=!partyView;
   $('#party-search').value='';draw();if(partyView)renderParties();
 }
