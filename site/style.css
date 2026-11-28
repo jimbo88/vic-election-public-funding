@@ -9,3 +9,5 @@
 .party-totals{display:flex;flex-wrap:wrap;justify-content:flex-end;column-gap:12px;row-gap:2px;text-align:right;white-space:nowrap}
 
 .party-choice{display:grid;grid-template-columns:minmax(0,1fr) minmax(62px,auto) minmax(68px,auto);align-items:start;gap:12px}.party-votes,.party-value{text-align:right;white-space:nowrap}.party-choice>span:first-child{overflow-wrap:anywhere}
+
+.footer-contact{color:inherit;text-decoration:underline;text-underline-offset:3px}.footer-contact:hover{color:#176a5a}
