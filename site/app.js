@@ -32,12 +32,13 @@ map.addEventListener('pointermove',e=>{if(!dragging)return;const box=map.getBoun
 map.addEventListener('pointerup',e=>{dragging=null;if(e.target.hasPointerCapture(e.pointerId))e.target.releasePointerCapture(e.pointerId)});map.addEventListener('pointercancel',()=>{dragging=null});
 
 let partySelection='',activeView='electorate';
+const independentCouncilGroups=new Set(['abeysinghe, susantha','fisher, eve','mchugh, nick','raizada, rakesh','razos, peter']);
 function partyEntries(){
   const grouped=new Map();
   for(const [chamber,data] of Object.entries(results.houses)) for(const contest of data.contests){
     if(contest.unavailable)continue;
     for(const row of contest.rows){
-      const independent=chamber==='assembly' && /^(independent|independent candidate)$/i.test(row.party.trim());
+      const independent=(chamber==='assembly' && /^(independent|independent candidate)$/i.test(row.party.trim())) || (chamber==='council' && independentCouncilGroups.has(row.party.trim().toLocaleLowerCase()));
       if(chamber==='council' && /^group\s+[a-z]+$/i.test(row.party.trim()))continue;
       const label=independent ? `${row.name} (Independent)` : row.party.trim();
       if(!label)continue;
@@ -59,7 +60,7 @@ function renderParties(){
   $('#party-search').placeholder=independentView?'Search independents':'Search parties';
   $('#party-list').setAttribute('aria-label',independentView?'Independent candidates':'Parties and named joint groups');
   $('#party-view').setAttribute('aria-label',independentView?'Results by independent':'Results by party');
-  $('#party-note').textContent=independentView?'Independent Assembly candidates are listed individually. The Council page reports group totals, so individual independents cannot be identified reliably here. Entries below 4% are shown as $0; values remain indicative.':'Names are grouped as reported by the VEC. Named Council joint groups are shown together; their votes are not split between parties. Council groups without a party name are excluded because their affiliation is not identified. Entries below 4% are shown as $0; values remain indicative.';
+  $('#party-note').textContent=independentView?'Independent Assembly candidates and identified independent Council groups are listed individually. Council entries use group totals, which may include votes for other group members. Entries below 4% are shown as $0; values remain indicative.':'Names are grouped as reported by the VEC. Named Council joint groups are shown together; their votes are not split between parties. Council groups without a party name are excluded because their affiliation is not identified. Entries below 4% are shown as $0; values remain indicative.';
   const shown=parties.filter(p=>p.label.toLocaleLowerCase().includes(query));
   $('#party-list').innerHTML=shown.length?shown.map(p=>`<button type="button" class="party-choice ${p.id===partySelection?'active':''}" data-party="${esc(p.id)}" aria-pressed="${p.id===partySelection}"><span>${esc(p.label)}</span><span class="party-votes">${number(p.entries.reduce((sum,r)=>sum+r.votes,0))} votes</span><span class="party-value">${money(p.entries.reduce((sum,r)=>sum+voteValue(r,r.chamber),0))}</span></button>`).join(''):(independentView?'<p>No matching independents.</p>':'<p>No matching parties.</p>');
   document.querySelectorAll('[data-party]').forEach(b=>b.onclick=()=>{partySelection=b.dataset.party;renderParties();saveLocation()});
