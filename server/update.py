@@ -149,14 +149,18 @@ def publish(data, push):
     if changed:
         OUT.parent.mkdir(parents=True, exist_ok=True)
         tmp = OUT.with_suffix('.tmp'); tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2)+'\n', encoding='utf-8'); tmp.replace(OUT)
-    if push:
-        dirty = subprocess.run(['git', 'diff', '--quiet', 'HEAD', '--', 'site/data/results.json'], cwd=ROOT).returncode
-        if dirty == 1:
-            subprocess.run(['git','add','--','site/data/results.json'], cwd=ROOT, check=True)
-            subprocess.run(['git','commit','--only','-m','Update VEC results','--','site/data/results.json'], cwd=ROOT, check=True)
-        elif dirty != 0: raise RuntimeError('Unable to inspect Git changes')
-        subprocess.run(['git','push'], cwd=ROOT, check=True)
+    if push: sync_git()
     print('Updated results' if changed else 'No changes', flush=True)
+
+def sync_git():
+    # Include tracked edits, new files and deletions, respecting .gitignore.
+    subprocess.run(['git', 'add', '-A'], cwd=ROOT, check=True)
+    dirty = subprocess.run(['git', 'diff', '--cached', '--quiet', '--exit-code'], cwd=ROOT).returncode
+    if dirty == 1:
+        subprocess.run(['git', 'commit', '-m', 'Update dashboard and VEC results'], cwd=ROOT, check=True)
+    elif dirty != 0:
+        raise RuntimeError('Unable to inspect staged Git changes')
+    subprocess.run(['git', 'push'], cwd=ROOT, check=True)
 
 def main():
     parser = argparse.ArgumentParser(description='Collect public VEC 2026 results pages')
@@ -168,6 +172,9 @@ def main():
         try: publish(collect(), args.push)
         except Exception as error:
             print('Update failed:', error, flush=True)
+            if args.push:
+                try: sync_git()
+                except Exception as sync_error: print('Git sync failed:', sync_error, flush=True)
             if args.once: raise
         if args.once: break
         time.sleep(max(0, args.interval - (time.monotonic() - started)))
