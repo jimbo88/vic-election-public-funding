@@ -4,7 +4,7 @@ let house='assembly', selected='', results=null, maps={}, view={x:0,y:0,w:800,h:
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function renderDetail(){let c=results?.houses[house].contests.find(x=>key(x.name)===key(selected));let rate=house==='assembly'?7.7:3.84;if(!selected){$('#detail').innerHTML='<p class="eyebrow">ELECTORATE DETAIL</p><h3>Choose a place</h3><p class="hint">Select a district or region to see its first preference votes and indicative vote values.</p>';return}if(!c){$('#detail').innerHTML=`<p class="eyebrow">ELECTORATE DETAIL</p><h3>${esc(selected)}</h3><p class="hint">No results are available for this area in the current feed.</p>`;return}if(c.unavailable){$('#detail').innerHTML=`<p class="eyebrow">ELECTORATE DETAIL</p><h3>${esc(c.name)}</h3><p class="hint">Results are unavailable because the VEC page could not be verified. <a href="${esc(c.url)}">View the VEC page</a>.</p>`;return}let total=c.rows.reduce((a,r)=>a+voteValue(r,house),0);$('#detail').innerHTML=`<p class="eyebrow">${house==='assembly'?'ASSEMBLY DISTRICT':'COUNCIL REGION'}</p><h3>${esc(c.name)}</h3>${c.stale?'<p class="hint"><strong>Previous results:</strong> the latest VEC page could not be verified.</p>':''}<p class="meta">${number(c.formal)} formal votes counted${c.updated?' &middot; VEC updated '+esc(c.updated):''}</p><div class="stat"><small>INDICATIVE VALUE OF REPORTED VOTES</small><strong>${money(total)}</strong><small>Subject to final eligibility and expenditure limits</small></div><p class="eyebrow">FIRST PREFERENCES</p>${c.rows.map(r=>`<div class="row"><div class="rowtop"><span>${esc(r.party)}</span><span>${money(voteValue(r,house))}</span></div><small>${r.name&&r.name!==r.party?esc(r.name)+' · ':''}${number(r.votes)} votes · ${r.percent.toFixed(1)}% of formal votes &middot; ${r.percent>=4?'4% threshold reached':'below 4% threshold'}</small><div class="bar"><span style="width:${Math.min(100,r.percent)}%"></span></div></div>`).join('')||'<p class="hint">No votes reported yet.</p>'}`}
 function draw(){if(zoomFrame!==null){cancelAnimationFrame(zoomFrame);zoomFrame=null}displayedView={...view};const geo=maps[house], prop=house==='assembly'?'district_label':'region_label';const coords=[];for(const f of geo.features){let walk=x=>{if(typeof x[0]==='number')coords.push(x);else x.forEach(walk)};walk(f.geometry.coordinates)}const xs=coords.map(p=>p[0]),ys=coords.map(p=>-p[1]);let minx=Infinity,maxx=-Infinity,miny=Infinity,maxy=-Infinity;for(let i=0;i<xs.length;i++){minx=Math.min(minx,xs[i]);maxx=Math.max(maxx,xs[i]);miny=Math.min(miny,ys[i]);maxy=Math.max(maxy,ys[i])}let w=800,h=440,scale=Math.min((w-20)/(maxx-minx),(h-20)/(maxy-miny)),ox=(w-(maxx-minx)*scale)/2,oy=(h-(maxy-miny)*scale)/2;const path=ring=>ring.map((p,i)=>`${i?'L':'M'}${((p[0]-minx)*scale+ox).toFixed(1)},${((-p[1]-miny)*scale+oy).toFixed(1)}`).join('')+'Z';$('#map').innerHTML=`<svg viewBox="${view.x} ${view.y} ${view.w} ${view.h}" preserveAspectRatio="none" role="group" aria-label="Select an electorate">${geo.features.map(f=>{let polys=f.geometry.type==='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates;let d=polys.map(p=>p.map(path).join('')).join('');let name=f.properties[prop];return `<path class="area ${key(name)===key(selected)?'selected':''}" fill-rule="evenodd" d="${d}" tabindex="0" role="button" aria-label="${esc(name)}" data-name="${esc(name)}"><title>${esc(name)}</title></path>`}).join('')}</svg>`;document.querySelectorAll('.area').forEach(el=>{el.addEventListener('click',()=>{if(!moved)choose(el.dataset.name)});el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();moved=false;choose(el.dataset.name)}})});$('#chooser').innerHTML='<option value="">Select an electorate</option>'+geo.features.map(f=>f.properties[prop]).sort().map(n=>`<option ${key(n)===key(selected)?'selected':''}>${esc(n)}</option>`).join('');renderDetail()}
-function choose(n){selected=n;hideTooltip();draw()}document.querySelectorAll('[data-house]').forEach(b=>b.onclick=()=>{hideTooltip();house=b.dataset.house;selected='';view={x:0,y:0,w:800,h:440};displayedView={...view};if(zoomFrame!==null){cancelAnimationFrame(zoomFrame);zoomFrame=null}document.querySelectorAll('[data-house]').forEach(x=>x.classList.toggle('active',x===b));$('#maptitle').textContent=house==='assembly'?'Lower house districts':'Upper house regions';draw()});$('#chooser').onchange=e=>choose(e.target.value);
+function choose(n){selected=n;hideTooltip();draw();saveLocation()}document.querySelectorAll('[data-house]').forEach(b=>b.onclick=()=>{hideTooltip();house=b.dataset.house;selected='';view={x:0,y:0,w:800,h:440};displayedView={...view};if(zoomFrame!==null){cancelAnimationFrame(zoomFrame);zoomFrame=null}document.querySelectorAll('[data-house]').forEach(x=>x.classList.toggle('active',x===b));$('#maptitle').textContent=house==='assembly'?'Lower house districts':'Upper house regions';draw();saveLocation()});$('#chooser').onchange=e=>choose(e.target.value);
 
 function updateView(animate=false){
   const svg=$('#map svg');if(!svg)return;
@@ -52,7 +52,7 @@ function renderParties(){
   const parties=partyEntries(),query=$('#party-search').value.trim().toLocaleLowerCase();
   const shown=parties.filter(p=>p.label.toLocaleLowerCase().includes(query));
   $('#party-list').innerHTML=shown.length?shown.map(p=>`<button type="button" class="party-choice ${p.id===partySelection?'active':''}" data-party="${esc(p.id)}" aria-pressed="${p.id===partySelection}"><span>${esc(p.label)}</span><span>${number(p.entries.reduce((sum,r)=>sum+r.votes,0))} votes</span></button>`).join(''):'<p>No matching parties or groups.</p>';
-  document.querySelectorAll('[data-party]').forEach(b=>b.onclick=()=>{partySelection=b.dataset.party;renderParties()});
+  document.querySelectorAll('[data-party]').forEach(b=>b.onclick=()=>{partySelection=b.dataset.party;renderParties();saveLocation()});
   const party=parties.find(p=>p.id===partySelection);
   if(!party){$('#party-detail').innerHTML='<h3>Choose a party or group</h3><p>See the reported vote value for each district or region.</p>';return}
   let total=party.entries.reduce((sum,r)=>sum+r.votes,0), value=party.entries.reduce((sum,r)=>sum+voteValue(r,r.chamber),0);
@@ -63,8 +63,32 @@ document.querySelectorAll('[data-view]').forEach(button=>button.addEventListener
   const chosen=button.dataset.view;
   document.querySelectorAll('[data-view]').forEach(b=>{const active=b===button;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});
   $('#electorate-view').hidden=chosen!=='electorate';$('#party-view').hidden=chosen!=='party';
-  if(chosen==='party')renderParties();
+  if(chosen==='party')renderParties();saveLocation();
 }));
 $('#party-search').addEventListener('input',renderParties);
 
-async function init(){try{let [a,c,r]=await Promise.all(['data/state_assembly_2022.geojson','data/state_council_2022.geojson','data/results.json'].map(async u=>{let res=await fetch(u,{cache:'no-cache'});if(!res.ok)throw Error(u);return res.json()}));maps={assembly:a,council:c};results=r;$('#status').textContent=r.sample?'VEC test data':'Progressive results';$('#updated').textContent='Updated '+new Date(r.generatedAt).toLocaleString('en-AU',{timeZone:'Australia/Melbourne',dateStyle:'medium',timeStyle:'short'})+' Melbourne time';draw()}catch(e){$('#status').textContent='Data unavailable';$('#updated').textContent='Check back later';$('#detail').textContent='Unable to load the map or results. Serve this site over HTTP and check the data files.';console.error(e)}}init();
+function saveLocation(){
+  const url=new URL(window.location.href);
+  const partyView=!$('#party-view').hidden;
+  for(const key of ['view','house','electorate','party'])url.searchParams.delete(key);
+  if(partyView){url.searchParams.set('view','party');if(partySelection)url.searchParams.set('party',partySelection)}
+  else {url.searchParams.set('view','electorate');url.searchParams.set('house',house);if(selected)url.searchParams.set('electorate',selected)}
+  if(url.href!==location.href)history.pushState(null,'',url);
+}
+function restoreLocation(){
+  if(!results)return;
+  const params=new URLSearchParams(location.search),partyView=params.get('view')==='party';
+  const requestedHouse=params.get('house');house=requestedHouse==='council'?'council':'assembly';
+  const names=maps[house].features.map(f=>f.properties[house==='assembly'?'district_label':'region_label']);
+  selected=names.find(n=>key(n)===key(params.get('electorate')||''))||'';
+  partySelection=partyEntries().some(p=>p.id===params.get('party'))?params.get('party'):'';
+  view={x:0,y:0,w:800,h:440};displayedView={...view};
+  document.querySelectorAll('[data-house]').forEach(b=>b.classList.toggle('active',b.dataset.house===house));
+  $('#maptitle').textContent=house==='assembly'?'Lower house districts':'Upper house regions';
+  document.querySelectorAll('[data-view]').forEach(b=>{const active=b.dataset.view===(partyView?'party':'electorate');b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});
+  $('#electorate-view').hidden=partyView;$('#party-view').hidden=!partyView;
+  $('#party-search').value='';draw();if(partyView)renderParties();
+}
+window.addEventListener('popstate',restoreLocation);
+
+async function init(){try{let [a,c,r]=await Promise.all(['data/state_assembly_2022.geojson','data/state_council_2022.geojson','data/results.json'].map(async u=>{let res=await fetch(u,{cache:'no-cache'});if(!res.ok)throw Error(u);return res.json()}));maps={assembly:a,council:c};results=r;$('#status').textContent=r.sample?'VEC test data':'Progressive results';$('#updated').textContent='Updated '+new Date(r.generatedAt).toLocaleString('en-AU',{timeZone:'Australia/Melbourne',dateStyle:'medium',timeStyle:'short'})+' Melbourne time';restoreLocation()}catch(e){$('#status').textContent='Data unavailable';$('#updated').textContent='Check back later';$('#detail').textContent='Unable to load the map or results. Serve this site over HTTP and check the data files.';console.error(e)}}init();
