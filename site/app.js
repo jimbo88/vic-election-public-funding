@@ -31,6 +31,11 @@ map.addEventListener('pointerdown',e=>{if(e.button!==0)return;if(zoomFrame!==nul
 map.addEventListener('pointermove',e=>{if(!dragging)return;const box=map.getBoundingClientRect();if(Math.hypot(e.clientX-dragging.startX,e.clientY-dragging.startY)>4)moved=true;if(moved){view.x-=(e.clientX-dragging.x)*view.w/box.width;view.y-=(e.clientY-dragging.y)*view.h/box.height;clampView();updateView()}dragging.x=e.clientX;dragging.y=e.clientY});
 map.addEventListener('pointerup',e=>{dragging=null;if(e.target.hasPointerCapture(e.pointerId))e.target.releasePointerCapture(e.pointerId)});map.addEventListener('pointercancel',()=>{dragging=null});
 
+const summaryInfoButton=$('#summary-info-button'),summaryNote=$('#summary-note');
+function setSummaryInfo(open){summaryNote.hidden=!open;summaryInfoButton.setAttribute('aria-expanded',String(open))}
+summaryInfoButton.addEventListener('click',()=>setSummaryInfo(summaryNote.hidden));
+document.addEventListener('click',e=>{if(!e.target.closest('.summary-info'))setSummaryInfo(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!summaryNote.hidden){setSummaryInfo(false);summaryInfoButton.focus()}});
 let partySelection='',activeView='electorate';
 const independentCouncilGroups=new Set(['abeysinghe, susantha','fisher, eve','mchugh, nick','raizada, rakesh','razos, peter']);
 function partyEntries(){
@@ -38,9 +43,9 @@ function partyEntries(){
   for(const [chamber,data] of Object.entries(results.houses)) for(const contest of data.contests){
     if(contest.unavailable)continue;
     for(const row of contest.rows){
-      const independent=(chamber==='assembly' && /^(independent|independent candidate)$/i.test(row.party.trim())) || (chamber==='council' && independentCouncilGroups.has(row.party.trim().toLocaleLowerCase()));
-      if(chamber==='council' && /^group\s+[a-z]+$/i.test(row.party.trim()))continue;
-      const label=independent ? `${row.name} (Independent)` : row.party.trim();
+      const unidentifiedGroup=chamber==='council' && /^group\s+[a-z]+$/i.test(row.party.trim());
+      const independent=(chamber==='assembly' && /^(independent|independent candidate)$/i.test(row.party.trim())) || (chamber==='council' && (unidentifiedGroup || independentCouncilGroups.has(row.party.trim().toLocaleLowerCase())));
+      const label=unidentifiedGroup ? `${row.party.trim()} (${contest.name})` : independent ? `${row.name} (Independent)` : row.party.trim();
       if(!label)continue;
       const id=(independent?'candidate:':'group:')+label.toLocaleLowerCase();
       if(!grouped.has(id))grouped.set(id,{id,label,independent,entries:[]});
@@ -58,7 +63,7 @@ function renderSummary(){
   $('#summary-independent').textContent=money(independents);
   const contests=Object.values(results.houses).flatMap(h=>h.contests);
   const unavailable=contests.filter(c=>c.unavailable).length,stale=contests.filter(c=>c.stale).length;
-  $('#summary-note').textContent='Estimates apply the 4% threshold to reported entries. Council groups without an identified affiliation are excluded; named joint groups are included with parties. Actual entitlements depend on final eligibility and expenditure.'+(unavailable?` ${unavailable} electorate results unavailable.`:'')+(stale?` ${stale} electorate results use previous data.`:'');
+  $('#summary-note').textContent='Estimates apply the 4% threshold to reported entries. Council groups without an identified affiliation are included with independents; named joint groups are included with parties. Actual entitlements depend on final eligibility and expenditure.'+(unavailable?` ${unavailable} electorate results unavailable.`:'')+(stale?` ${stale} electorate results use previous data.`:'');
 }
 function renderParties(){
   if(!results)return;
@@ -71,7 +76,7 @@ function renderParties(){
   $('#party-search').placeholder=independentView?'Search independents':'Search parties';
   $('#party-list').setAttribute('aria-label',independentView?'Independent candidates':'Parties and named joint groups');
   $('#party-view').setAttribute('aria-label',independentView?'Results by independent':'Results by party');
-  $('#party-note').textContent=independentView?'Independent Assembly candidates and identified independent Council groups are listed individually. Council entries use group totals, which may include votes for other group members. Entries below 4% are shown as $0; values remain indicative.':'Names are grouped as reported by the VEC. Named Council joint groups are shown together; their votes are not split between parties. Council groups without a party name are excluded because their affiliation is not identified. Entries below 4% are shown as $0; values remain indicative.';
+  $('#party-note').textContent=independentView?'Independent Assembly candidates and Council groups without an identified party affiliation are listed individually. Council entries use group totals, which may include votes for other group members. Entries below 4% are shown as $0; values remain indicative.':'Names are grouped as reported by the VEC. Named Council joint groups are shown together; their votes are not split between parties. Council groups without a party name are included under independents. Entries below 4% are shown as $0; values remain indicative.';
   const shown=parties.filter(p=>p.label.toLocaleLowerCase().includes(query));
   $('#party-list').innerHTML=shown.length?shown.map(p=>`<button type="button" class="party-choice ${p.id===partySelection?'active':''}" data-party="${esc(p.id)}" aria-pressed="${p.id===partySelection}"><span>${esc(p.label)}</span><span class="party-votes">${number(p.entries.reduce((sum,r)=>sum+r.votes,0))} votes</span><span class="party-value">${money(p.entries.reduce((sum,r)=>sum+voteValue(r,r.chamber),0))}</span></button>`).join(''):(independentView?'<p>No matching independents.</p>':'<p>No matching parties.</p>');
   document.querySelectorAll('[data-party]').forEach(b=>b.onclick=()=>{partySelection=b.dataset.party;renderParties();saveLocation()});
