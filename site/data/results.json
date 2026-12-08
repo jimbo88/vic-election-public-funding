@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:32:33.115053+00:00",
+  "generatedAt": "2026-12-08T04:47:50.252503+00:00",
   "sample": false,
   "source": "VEC public results pages",
   "houses": {
@@ -7,58 +7,58 @@
       "contests": [
         {
           "name": "Albert Park District",
-          "formal": 42235,
-          "updated": "Tuesday, 8 December 2026 15:30:02",
+          "formal": 42233,
+          "updated": "Tuesday, 8 December 2026 15:45:02",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Albert-Park-District-results",
           "rows": [
             {
               "name": "COOK, Andrew",
               "party": "Liberal",
-              "votes": 15929,
-              "percent": 37.715165147389605
+              "votes": 15928,
+              "percent": 37.714583382662845
             },
             {
               "name": "SEMMENS, Sonya",
               "party": "The Greens",
               "votes": 9690,
-              "percent": 22.943056706523027
+              "percent": 22.944143205550162
             },
             {
               "name": "TAYLOR, Nina",
               "party": "Australian Labor Party",
               "votes": 7431,
-              "percent": 17.594412217355273
+              "percent": 17.59524542419435
             },
             {
               "name": "LINDRUM, Tam",
               "party": "One Nation Victoria",
               "votes": 4262,
-              "percent": 10.091156623653367
+              "percent": 10.091634503824023
             },
             {
               "name": "DRAGWIDGE, Georgie",
               "party": "Independent",
               "votes": 2326,
-              "percent": 5.507280691369717
+              "percent": 5.507541495986551
             },
             {
               "name": "BOLGER, Colleen",
               "party": "Victorian Socialists",
-              "votes": 1787,
-              "percent": 4.231087960222564
+              "votes": 1786,
+              "percent": 4.22892051239552
             },
             {
               "name": "KING, Adrian William",
               "party": "Independent",
               "votes": 810,
-              "percent": 1.917840653486445
+              "percent": 1.917931475386546
             }
           ]
         },
         {
           "name": "Ashwood District",
           "formal": 46774,
-          "updated": "Tuesday, 8 December 2026 15:30:02",
+          "updated": "Tuesday, 8 December 2026 15:45:02",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ashwood-District-results",
           "rows": [
             {
@@ -107,108 +107,108 @@
         },
         {
           "name": "Bass District",
-          "formal": 51410,
-          "updated": "Tuesday, 8 December 2026 15:30:02",
+          "formal": 51608,
+          "updated": "Tuesday, 8 December 2026 15:45:02",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bass-District-results",
           "rows": [
             {
               "name": "HALSTEAD, Rochelle",
               "party": "Liberal",
-              "votes": 18034,
-              "percent": 35.078778447772805
+              "votes": 18094,
+              "percent": 35.06045574329561
             },
             {
               "name": "SCHELLEKENS, Nikole",
               "party": "One Nation Victoria",
-              "votes": 16084,
-              "percent": 31.285742073526553
+              "votes": 16155,
+              "percent": 31.303286312199656
             },
             {
               "name": "BUCKINGHAM, Chris",
               "party": "Australian Labor Party",
-              "votes": 7518,
-              "percent": 14.623614082863256
+              "votes": 7542,
+              "percent": 14.61401333126647
             },
             {
               "name": "THORN, Sophie",
               "party": "The Greens",
-              "votes": 6920,
-              "percent": 13.460416261427739
+              "votes": 6948,
+              "percent": 13.463028987753836
             },
             {
               "name": "JOBE, Chris",
               "party": "Victorian Socialists",
-              "votes": 1812,
-              "percent": 3.5246061077611355
+              "votes": 1818,
+              "percent": 3.5227096574174546
             },
             {
               "name": "CAUNEAC, Ben",
               "party": "Family First",
-              "votes": 1042,
-              "percent": 2.026843026648512
+              "votes": 1051,
+              "percent": 2.0365059680669666
             }
           ]
         },
         {
           "name": "Bayswater District",
-          "formal": 44697,
-          "updated": "Tuesday, 8 December 2026 15:30:02",
+          "formal": 44703,
+          "updated": "Tuesday, 8 December 2026 15:45:02",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bayswater-District-results",
           "rows": [
             {
               "name": "KITCHEN, David",
               "party": "Liberal",
-              "votes": 16979,
-              "percent": 37.9868895004139
+              "votes": 16981,
+              "percent": 37.98626490392144
             },
             {
               "name": "BLEAKNEY, Kayte",
               "party": "One Nation Victoria",
-              "votes": 9036,
-              "percent": 20.216121887374992
+              "votes": 9037,
+              "percent": 20.215645482406103
             },
             {
               "name": "BUXTON, Julie",
               "party": "Australian Labor Party",
-              "votes": 8281,
-              "percent": 18.5269704901895
+              "votes": 8283,
+              "percent": 18.528957788067917
             },
             {
               "name": "KENNEDY, Jess",
               "party": "The Greens",
-              "votes": 6596,
-              "percent": 14.757142537530482
+              "votes": 6597,
+              "percent": 14.757398832293134
             },
             {
               "name": "FERGUSON, Alec",
               "party": "Victorian Socialists",
               "votes": 1572,
-              "percent": 3.5170145647358884
+              "percent": 3.51654251392524
             },
             {
               "name": "COOMBES, Gary",
               "party": "Family First",
               "votes": 1278,
-              "percent": 2.8592522988120006
+              "percent": 2.8588685323132674
             },
             {
               "name": "CLARKE, Mathew",
               "party": "Independent",
               "votes": 668,
-              "percent": 1.4945074613508735
+              "percent": 1.4943068697850255
             },
             {
               "name": "HUBBARD, Naomi",
               "party": "Labour DLP",
               "votes": 287,
-              "percent": 0.6421012595923664
+              "percent": 0.6420150772878778
             }
           ]
         },
         {
           "name": "Bellarine District",
           "formal": 52046,
-          "updated": "Tuesday, 8 December 2026 15:30:02",
+          "updated": "Tuesday, 8 December 2026 15:45:02",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bellarine-District-results",
           "rows": [
             {
@@ -264,7 +264,7 @@
         {
           "name": "Benambra District",
           "formal": 43642,
-          "updated": "Tuesday, 8 December 2026 15:30:02",
+          "updated": "Tuesday, 8 December 2026 15:45:02",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Benambra-District-results",
           "rows": [
             {
@@ -326,7 +326,7 @@
         {
           "name": "Bendigo East District",
           "formal": 48610,
-          "updated": "Tuesday, 8 December 2026 15:30:02",
+          "updated": "Tuesday, 8 December 2026 15:45:02",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bendigo-East-District-results",
           "rows": [
             {
@@ -388,7 +388,7 @@
         {
           "name": "Bendigo West District",
           "formal": 43209,
-          "updated": "Tuesday, 8 December 2026 15:30:02",
+          "updated": "Tuesday, 8 December 2026 15:45:02",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bendigo-West-District-results",
           "rows": [
             {
@@ -438,7 +438,7 @@
         {
           "name": "Bentleigh District",
           "formal": 49396,
-          "updated": "Tuesday, 8 December 2026 15:30:02",
+          "updated": "Tuesday, 8 December 2026 15:45:02",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bentleigh-District-results",
           "rows": [
             {
@@ -482,7 +482,7 @@
         {
           "name": "Berwick District",
           "formal": 57837,
-          "updated": "Tuesday, 8 December 2026 15:30:02",
+          "updated": "Tuesday, 8 December 2026 15:45:02",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Berwick-District-results",
           "rows": [
             {
@@ -544,7 +544,7 @@
         {
           "name": "Box Hill District",
           "formal": 46538,
-          "updated": "Tuesday, 8 December 2026 15:30:02",
+          "updated": "Tuesday, 8 December 2026 15:45:02",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Box-Hill-District-results",
           "rows": [
             {
@@ -600,7 +600,7 @@
         {
           "name": "Brighton District",
           "formal": 44547,
-          "updated": "Tuesday, 8 December 2026 15:30:02",
+          "updated": "Tuesday, 8 December 2026 15:45:02",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Brighton-District-results",
           "rows": [
             {
@@ -655,76 +655,76 @@
         },
         {
           "name": "Broadmeadows District",
-          "formal": 39285,
-          "updated": "Tuesday, 8 December 2026 15:30:02",
+          "formal": 39289,
+          "updated": "Tuesday, 8 December 2026 15:45:02",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Broadmeadows-District-results",
           "rows": [
             {
               "name": "MATTHEWS-WARD, Kathleen",
               "party": "Australian Labor Party",
               "votes": 9954,
-              "percent": 25.33791523482245
+              "percent": 25.335335590114283
             },
             {
               "name": "DUZOVA, Baris",
               "party": "Liberal",
               "votes": 7538,
-              "percent": 19.1879852360952
+              "percent": 19.186031713711216
             },
             {
               "name": "KEIRS, Ethan",
               "party": "One Nation Victoria",
-              "votes": 7042,
-              "percent": 17.92541682576047
+              "votes": 7044,
+              "percent": 17.92868232838708
             },
             {
               "name": "NASIM, Maryam",
               "party": "The Greens",
               "votes": 6912,
-              "percent": 17.59450171821306
+              "percent": 17.592710427855124
             },
             {
               "name": "YOLBULAN, Mutullah Can",
               "party": "Victorian Socialists",
               "votes": 2869,
-              "percent": 7.303041873488608
+              "percent": 7.30229835322864
             },
             {
               "name": "BOLTON, Sue",
               "party": "Socialist Alliance",
-              "votes": 2064,
-              "percent": 5.2539137075219555
+              "votes": 2066,
+              "percent": 5.258469291659243
             },
             {
               "name": "ELMUSTAPHA, Mohamad",
               "party": "Independent",
               "votes": 878,
-              "percent": 2.234949726358661
+              "percent": 2.2347221868716436
             },
             {
               "name": "WILSON, Russell",
               "party": "Family First",
               "votes": 730,
-              "percent": 1.858215603920071
+              "percent": 1.8580264196085419
             },
             {
               "name": "EL YOUSSEF, Mohamad",
               "party": "Independent",
               "votes": 691,
-              "percent": 1.7589410716558482
+              "percent": 1.758761994451373
             },
             {
               "name": "UNICOMB, Rachel",
               "party": "Animal Justice Party",
               "votes": 607,
-              "percent": 1.5451190021636756
+              "percent": 1.5449616941128559
             }
           ]
         },
         {
           "name": "Brunswick District",
           "formal": 44597,
-          "updated": "Tuesday, 8 December 2026 15:30:02",
+          "updated": "Tuesday, 8 December 2026 15:45:02",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Brunswick-District-results",
           "rows": [
             {
@@ -779,64 +779,64 @@
         },
         {
           "name": "Bulleen District",
-          "formal": 43016,
-          "updated": "Tuesday, 8 December 2026 15:30:02",
+          "formal": 43015,
+          "updated": "Tuesday, 8 December 2026 15:45:02",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bulleen-District-results",
           "rows": [
             {
               "name": "GUY, Matthew",
               "party": "Liberal",
               "votes": 23215,
-              "percent": 53.968290868514046
+              "percent": 53.96954550738114
             },
             {
               "name": "DALE, Tim",
               "party": "Australian Labor Party",
               "votes": 6346,
-              "percent": 14.752650176678445
+              "percent": 14.752993141927234
             },
             {
               "name": "ATHARI, Mahdi",
               "party": "One Nation Victoria",
-              "votes": 5375,
-              "percent": 12.495350567230798
+              "votes": 5376,
+              "percent": 12.497965825874696
             },
             {
               "name": "LIGHTBODY, Tomas",
               "party": "The Greens",
-              "votes": 5171,
-              "percent": 12.021108424772178
+              "votes": 5170,
+              "percent": 12.019063117517145
             },
             {
               "name": "TAFIDIS, Dimitrios",
               "party": "Victorian Socialists",
-              "votes": 1007,
-              "percent": 2.340989399293286
+              "votes": 1006,
+              "percent": 2.338719051493665
             },
             {
               "name": "RUBLEE, Greg",
               "party": "Independent",
               "votes": 894,
-              "percent": 2.0782964478333645
+              "percent": 2.078344763454609
             },
             {
               "name": "HARVEY, Bradley",
               "party": "Family First",
               "votes": 624,
-              "percent": 1.4506230239910731
+              "percent": 1.45065674764617
             },
             {
               "name": "PALIOURAS, Amanda",
               "party": "Independent",
               "votes": 384,
-              "percent": 0.8926910916868142
+              "percent": 0.8927118447053354
             }
           ]
         },
         {
           "name": "Bundoora District",
           "formal": 42158,
-          "updated": "Tuesday, 8 December 2026 15:30:02",
+          "updated": "Tuesday, 8 December 2026 15:45:02",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bundoora-District-results",
           "rows": [
             {
@@ -892,14 +892,14 @@
         {
           "name": "Carrum District",
           "formal": 47038,
-          "updated": "Tuesday, 8 December 2026 15:30:04",
+          "updated": "Tuesday, 8 December 2026 15:45:04",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Carrum-District-results",
           "rows": [
             {
               "name": "SHELLEY, Jeff",
               "party": "Liberal",
-              "votes": 15744,
-              "percent": 33.47081083379395
+              "votes": 15743,
+              "percent": 33.46868489306518
             },
             {
               "name": "MATHEWS, Joshua",
@@ -916,8 +916,8 @@
             {
               "name": "PEGRUM, Zoe",
               "party": "The Greens",
-              "votes": 5727,
-              "percent": 12.175262553680003
+              "votes": 5728,
+              "percent": 12.177388494408776
             },
             {
               "name": "MACKENZIE, Harley",
@@ -947,108 +947,108 @@
         },
         {
           "name": "Caulfield District",
-          "formal": 43592,
-          "updated": "Tuesday, 8 December 2026 15:30:04",
+          "formal": 43595,
+          "updated": "Tuesday, 8 December 2026 15:45:04",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Caulfield-District-results",
           "rows": [
             {
               "name": "SOUTHWICK, David",
               "party": "Liberal",
-              "votes": 22914,
-              "percent": 52.56469076894843
+              "votes": 22915,
+              "percent": 52.56336735864204
             },
             {
               "name": "DOLEJŠÍ, Angel",
               "party": "The Greens",
               "votes": 8375,
-              "percent": 19.212240778124425
+              "percent": 19.210918683335247
             },
             {
               "name": "STAFRACE, Mikaela",
               "party": "Australian Labor Party",
-              "votes": 6038,
-              "percent": 13.851165351440631
+              "votes": 6039,
+              "percent": 13.852506021332722
             },
             {
               "name": "ABELMAN, Michael",
               "party": "One Nation Victoria",
-              "votes": 3592,
-              "percent": 8.240044044778859
+              "votes": 3593,
+              "percent": 8.241770845280422
             },
             {
               "name": "ABABNEH, Malak",
               "party": "Victorian Socialists",
               "votes": 1771,
-              "percent": 4.062672049917416
+              "percent": 4.062392476201399
             },
             {
               "name": "SHROOT, Yaakov Ziv",
               "party": "Independent",
               "votes": 586,
-              "percent": 1.3442833547439896
+              "percent": 1.3441908475742632
             },
             {
               "name": "GILBERT, Geneviève",
               "party": "Family First",
               "votes": 316,
-              "percent": 0.7249036520462471
+              "percent": 0.724853767633903
             }
           ]
         },
         {
           "name": "Clarinda District",
-          "formal": 41925,
-          "updated": "Tuesday, 8 December 2026 15:30:04",
+          "formal": 42007,
+          "updated": "Tuesday, 8 December 2026 15:45:04",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Clarinda-District-results",
           "rows": [
             {
               "name": "PAGANIS, John",
               "party": "Liberal",
-              "votes": 13830,
-              "percent": 32.98747763864043
+              "votes": 13849,
+              "percent": 32.968314804675416
             },
             {
               "name": "TAK, Meng Heang",
               "party": "Australian Labor Party",
-              "votes": 12246,
-              "percent": 29.209302325581394
+              "votes": 12269,
+              "percent": 29.20703692241769
             },
             {
               "name": "BAIN, Gavin",
               "party": "One Nation Victoria",
-              "votes": 5927,
-              "percent": 14.137149672033392
+              "votes": 5944,
+              "percent": 14.150022615278408
             },
             {
               "name": "BOYD-EEDLE, Conor",
               "party": "The Greens",
-              "votes": 4886,
-              "percent": 11.654144305307096
+              "votes": 4896,
+              "percent": 11.655200323755563
             },
             {
               "name": "WHITE, Caroline",
               "party": "Independent",
-              "votes": 3227,
-              "percent": 7.697078115682767
+              "votes": 3234,
+              "percent": 7.698716880519914
             },
             {
               "name": "MESSAGE, Kit",
               "party": "Victorian Socialists",
-              "votes": 1001,
-              "percent": 2.3875968992248064
+              "votes": 1003,
+              "percent": 2.3876972885471472
             },
             {
               "name": "ROCHE, Liam",
               "party": "Libertarian (formerly Liberal Democrats)",
-              "votes": 808,
-              "percent": 1.9272510435301131
+              "votes": 812,
+              "percent": 1.9330111648058657
             }
           ]
         },
         {
           "name": "Cranbourne District",
           "formal": 49346,
-          "updated": "Tuesday, 8 December 2026 15:30:04",
+          "updated": "Tuesday, 8 December 2026 15:45:04",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Cranbourne-District-results",
           "rows": [
             {
@@ -1104,7 +1104,7 @@
         {
           "name": "Croydon District",
           "formal": 48898,
-          "updated": "Tuesday, 8 December 2026 15:30:04",
+          "updated": "Tuesday, 8 December 2026 15:45:04",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Croydon-District-results",
           "rows": [
             {
@@ -1160,7 +1160,7 @@
         {
           "name": "Dandenong District",
           "formal": 41770,
-          "updated": "Tuesday, 8 December 2026 15:30:04",
+          "updated": "Tuesday, 8 December 2026 15:45:04",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Dandenong-District-results",
           "rows": [
             {
@@ -1216,7 +1216,7 @@
         {
           "name": "Eildon District",
           "formal": 41780,
-          "updated": "Tuesday, 8 December 2026 15:30:04",
+          "updated": "Tuesday, 8 December 2026 15:45:04",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eildon-District-results",
           "rows": [
             {
@@ -1272,7 +1272,7 @@
         {
           "name": "Eltham District",
           "formal": 46556,
-          "updated": "Tuesday, 8 December 2026 15:30:04",
+          "updated": "Tuesday, 8 December 2026 15:45:04",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eltham-District-results",
           "rows": [
             {
@@ -1322,63 +1322,63 @@
         {
           "name": "Essendon District",
           "formal": 46084,
-          "updated": "Tuesday, 8 December 2026 15:30:04",
+          "updated": "Tuesday, 8 December 2026 15:45:04",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Essendon-District-results",
           "rows": [
             {
               "name": "LE DEUX, Tommy",
               "party": "Liberal",
-              "votes": 13828,
-              "percent": 30.00607586147036
+              "votes": 13826,
+              "percent": 30.0017359604201
             },
             {
               "name": "THEODOSIS, Kat",
               "party": "Australian Labor Party",
-              "votes": 8436,
-              "percent": 18.305702629980036
+              "votes": 8437,
+              "percent": 18.307872580505162
             },
             {
               "name": "WILLIAMS, James",
               "party": "The Greens",
-              "votes": 7813,
-              "percent": 16.953823452825276
+              "votes": 7814,
+              "percent": 16.9559934033504
             },
             {
               "name": "BARNES, John",
               "party": "One Nation Victoria",
-              "votes": 5553,
-              "percent": 12.049735266035935
+              "votes": 5551,
+              "percent": 12.045395364985678
             },
             {
               "name": "YILDIZ, Oscar",
               "party": "Independent",
-              "votes": 4235,
-              "percent": 9.189740473917194
+              "votes": 4232,
+              "percent": 9.18323062234181
             },
             {
               "name": "KEDEM, Michal",
               "party": "Victorian Socialists",
-              "votes": 3684,
-              "percent": 7.994097734571652
+              "votes": 3687,
+              "percent": 8.000607586147037
             },
             {
               "name": "ADAMS, Ava",
               "party": "Independent",
-              "votes": 2283,
-              "percent": 4.9539970488672855
+              "votes": 2284,
+              "percent": 4.956166999392414
             },
             {
               "name": "MOHAMUD, Anab",
               "party": "Independent",
-              "votes": 252,
-              "percent": 0.5468275323322628
+              "votes": 253,
+              "percent": 0.5489974828573908
             }
           ]
         },
         {
           "name": "Eureka District",
           "formal": 50625,
-          "updated": "Tuesday, 8 December 2026 15:30:04",
+          "updated": "Tuesday, 8 December 2026 15:45:05",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eureka-District-results",
           "rows": [
             {
@@ -1440,7 +1440,7 @@
         {
           "name": "Euroa District",
           "formal": 45710,
-          "updated": "Tuesday, 8 December 2026 15:30:04",
+          "updated": "Tuesday, 8 December 2026 15:45:05",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Euroa-District-results",
           "rows": [
             {
@@ -1490,7 +1490,7 @@
         {
           "name": "Evelyn District",
           "formal": 47640,
-          "updated": "Tuesday, 8 December 2026 15:30:04",
+          "updated": "Tuesday, 8 December 2026 15:45:05",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Evelyn-District-results",
           "rows": [
             {
@@ -1540,7 +1540,7 @@
         {
           "name": "Footscray District",
           "formal": 41685,
-          "updated": "Tuesday, 8 December 2026 15:30:04",
+          "updated": "Tuesday, 8 December 2026 15:45:05",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Footscray-District-results",
           "rows": [
             {
@@ -1638,7 +1638,7 @@
         {
           "name": "Frankston District",
           "formal": 41810,
-          "updated": "Tuesday, 8 December 2026 15:30:04",
+          "updated": "Tuesday, 8 December 2026 15:45:05",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Frankston-District-results",
           "rows": [
             {
@@ -1712,7 +1712,7 @@
         {
           "name": "Geelong District",
           "formal": 46638,
-          "updated": "Tuesday, 8 December 2026 15:30:04",
+          "updated": "Tuesday, 8 December 2026 15:45:05",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Geelong-District-results",
           "rows": [
             {
@@ -1767,58 +1767,58 @@
         },
         {
           "name": "Gippsland East District",
-          "formal": 44318,
-          "updated": "Tuesday, 8 December 2026 15:30:06",
+          "formal": 44312,
+          "updated": "Tuesday, 8 December 2026 15:45:07",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Gippsland-East-District-results",
           "rows": [
             {
               "name": "RENDELL, Gemma",
               "party": "The Nationals",
               "votes": 17291,
-              "percent": 39.01574980820434
+              "percent": 39.021032677378585
             },
             {
               "name": "GOODMAN, Steve",
               "party": "One Nation Victoria",
-              "votes": 16277,
-              "percent": 36.72774042149916
+              "votes": 16275,
+              "percent": 36.7282000361076
             },
             {
               "name": "MUNRO, Ash",
               "party": "The Greens",
-              "votes": 4153,
-              "percent": 9.370910239631753
+              "votes": 4150,
+              "percent": 9.36540891857736
             },
             {
               "name": "STEPHENS, Sonny",
               "party": "Australian Labor Party",
-              "votes": 3515,
-              "percent": 7.931314590008574
+              "votes": 3514,
+              "percent": 7.930131792742372
             },
             {
               "name": "ESPESETH, Amy",
               "party": "Victorian Socialists",
               "votes": 1337,
-              "percent": 3.016832889570829
+              "percent": 3.0172413793103448
             },
             {
               "name": "MUIR, Ricky",
               "party": "Shooters, Fishers and Farmers Party Victoria",
               "votes": 1137,
-              "percent": 2.5655489868676384
+              "percent": 2.5658963711861347
             },
             {
               "name": "WATERS, Alison",
               "party": "Family First",
               "votes": 608,
-              "percent": 1.3719030642176995
+              "percent": 1.3720888246975989
             }
           ]
         },
         {
           "name": "Gippsland South District",
           "formal": 44190,
-          "updated": "Tuesday, 8 December 2026 15:30:06",
+          "updated": "Tuesday, 8 December 2026 15:45:07",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Gippsland-South-District-results",
           "rows": [
             {
@@ -1868,7 +1868,7 @@
         {
           "name": "Glen Waverley District",
           "formal": 44688,
-          "updated": "Tuesday, 8 December 2026 15:30:06",
+          "updated": "Tuesday, 8 December 2026 15:45:07",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Glen-Waverley-District-results",
           "rows": [
             {
@@ -1917,126 +1917,126 @@
         },
         {
           "name": "Greenvale District",
-          "formal": 42191,
-          "updated": "Tuesday, 8 December 2026 15:30:06",
+          "formal": 42190,
+          "updated": "Tuesday, 8 December 2026 15:45:07",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Greenvale-District-results",
           "rows": [
             {
               "name": "OVEREND, Jim",
               "party": "Liberal",
               "votes": 10507,
-              "percent": 24.90341542035031
+              "percent": 24.904005688551788
             },
             {
               "name": "WALTERS, Iwan",
               "party": "Australian Labor Party",
               "votes": 9894,
-              "percent": 23.45049892157095
+              "percent": 23.451054752310974
             },
             {
               "name": "MOORE, Chris",
               "party": "One Nation Victoria",
               "votes": 9855,
-              "percent": 23.358062145955298
+              "percent": 23.358615785731214
             },
             {
               "name": "MCGINNESS, Declan",
               "party": "The Greens",
               "votes": 4517,
-              "percent": 10.706074755279563
+              "percent": 10.706328513865845
             },
             {
               "name": "SAID, Hassan",
               "party": "Independent",
               "votes": 2572,
-              "percent": 6.096086843165604
+              "percent": 6.096231334439441
             },
             {
               "name": "SMELOV, Kirill",
               "party": "Victorian Socialists",
-              "votes": 2024,
-              "percent": 4.797231637078998
+              "votes": 2023,
+              "percent": 4.794975112585921
             },
             {
               "name": "YOHANNA, Mazen",
               "party": "Citizens Party",
               "votes": 991,
-              "percent": 2.3488421701310704
+              "percent": 2.34889784309078
             },
             {
               "name": "TITHERIDGE, Michael",
               "party": "Family First",
               "votes": 770,
-              "percent": 1.8250337749757057
+              "percent": 1.82507703247215
             },
             {
               "name": "ZOUGHAIB, Yehya",
               "party": "Independent",
               "votes": 592,
-              "percent": 1.403142850370932
+              "percent": 1.403176108082484
             },
             {
               "name": "FURINA, Rosanna",
               "party": "Animal Justice Party",
               "votes": 469,
-              "percent": 1.1116114811215663
+              "percent": 1.1116378288694004
             }
           ]
         },
         {
           "name": "Hastings District",
-          "formal": 44522,
-          "updated": "Tuesday, 8 December 2026 15:30:06",
+          "formal": 44521,
+          "updated": "Tuesday, 8 December 2026 15:45:07",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hastings-District-results",
           "rows": [
             {
               "name": "SCHIEFLER, Frank",
               "party": "Liberal",
-              "votes": 15351,
-              "percent": 34.479583127442616
+              "votes": 15349,
+              "percent": 34.47586532198289
             },
             {
               "name": "ANGELICO, Peter",
               "party": "One Nation Victoria",
               "votes": 13222,
-              "percent": 29.697677552670587
+              "percent": 29.698344601424047
             },
             {
               "name": "MERCURIO, Paul",
               "party": "Australian Labor Party",
-              "votes": 7909,
-              "percent": 17.764251381339562
+              "votes": 7910,
+              "percent": 17.76689652074302
             },
             {
               "name": "WILLOUGHBY, Isaac",
               "party": "The Greens",
               "votes": 5213,
-              "percent": 11.708818112393873
+              "percent": 11.709081107791828
             },
             {
               "name": "COULSON, Chloe",
               "party": "Animal Justice Party",
               "votes": 1439,
-              "percent": 3.2321099681056555
+              "percent": 3.232182565530873
             },
             {
               "name": "DENMAN, Michael",
               "party": "Victorian Socialists",
               "votes": 984,
-              "percent": 2.2101432999416017
+              "percent": 2.2101929426562745
             },
             {
               "name": "SMART, Jason",
               "party": "Independent",
               "votes": 404,
-              "percent": 0.9074165581061049
+              "percent": 0.9074369398710721
             }
           ]
         },
         {
           "name": "Hawthorn District",
           "formal": 46473,
-          "updated": "Tuesday, 8 December 2026 15:30:06",
+          "updated": "Tuesday, 8 December 2026 15:45:07",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hawthorn-District-results",
           "rows": [
             {
@@ -2086,7 +2086,7 @@
         {
           "name": "Ivanhoe District",
           "formal": 43444,
-          "updated": "Tuesday, 8 December 2026 15:30:06",
+          "updated": "Tuesday, 8 December 2026 15:45:07",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
           "rows": [
             {
@@ -2141,64 +2141,64 @@
         },
         {
           "name": "Kalkallo District",
-          "formal": 58069,
-          "updated": "Tuesday, 8 December 2026 15:30:06",
+          "formal": 58079,
+          "updated": "Tuesday, 8 December 2026 15:45:07",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kalkallo-District-results",
           "rows": [
             {
               "name": "DADISHO, Eddie",
               "party": "Liberal",
-              "votes": 18749,
-              "percent": 32.28745113571785
+              "votes": 18779,
+              "percent": 32.333545687770105
             },
             {
               "name": "STEANS, Troy",
               "party": "One Nation Victoria",
               "votes": 14311,
-              "percent": 24.644819094525477
+              "percent": 24.64057576748911
             },
             {
               "name": "SPENCE, Ros",
               "party": "Australian Labor Party",
-              "votes": 12342,
-              "percent": 21.25402538359538
+              "votes": 12321,
+              "percent": 21.214208233612837
             },
             {
               "name": "TIWARI, Payal",
               "party": "The Greens",
-              "votes": 6187,
-              "percent": 10.654566119616318
+              "votes": 6188,
+              "percent": 10.654453416897674
             },
             {
               "name": "MILLETT, Courtney",
               "party": "Victorian Socialists",
               "votes": 2502,
-              "percent": 4.308667275138197
+              "percent": 4.3079254119389105
             },
             {
               "name": "ISLAM, Rebeca",
               "party": "Independent",
               "votes": 1611,
-              "percent": 2.774285763488264
+              "percent": 2.7738080889822485
             },
             {
               "name": "DOBSON, Jeanette",
               "party": "Family First",
               "votes": 1552,
-              "percent": 2.6726824984070676
+              "percent": 2.672222317877374
             },
             {
               "name": "LYNCH, Matthew",
               "party": "Animal Justice Party",
               "votes": 815,
-              "percent": 1.4035027295114433
+              "percent": 1.4032610754317396
             }
           ]
         },
         {
           "name": "Kew District",
           "formal": 44686,
-          "updated": "Tuesday, 8 December 2026 15:30:06",
+          "updated": "Tuesday, 8 December 2026 15:45:07",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kew-District-results",
           "rows": [
             {
@@ -2266,7 +2266,7 @@
         {
           "name": "Kororoit District",
           "formal": 49406,
-          "updated": "Tuesday, 8 December 2026 15:30:06",
+          "updated": "Tuesday, 8 December 2026 15:45:07",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kororoit-District-results",
           "rows": [
             {
@@ -2328,7 +2328,7 @@
         {
           "name": "Lara District",
           "formal": 43014,
-          "updated": "Tuesday, 8 December 2026 15:30:06",
+          "updated": "Tuesday, 8 December 2026 15:45:07",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Lara-District-results",
           "rows": [
             {
@@ -2383,70 +2383,70 @@
         },
         {
           "name": "Laverton District",
-          "formal": 42195,
-          "updated": "Tuesday, 8 December 2026 15:30:06",
+          "formal": 42189,
+          "updated": "Tuesday, 8 December 2026 15:45:07",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Laverton-District-results",
           "rows": [
             {
               "name": "CONNOLLY, Sarah",
               "party": "Australian Labor Party",
               "votes": 11665,
-              "percent": 27.645455622704112
+              "percent": 27.649387281044824
             },
             {
               "name": "NOUNE, Ghada",
               "party": "Liberal",
-              "votes": 11015,
-              "percent": 26.10498874274203
+              "votes": 11009,
+              "percent": 26.094479603688164
             },
             {
               "name": "NGUYEN, Lucy",
               "party": "The Greens",
               "votes": 7937,
-              "percent": 18.810285578860054
+              "percent": 18.81296072435943
             },
             {
               "name": "PAREDES, Rufo",
               "party": "One Nation Victoria",
               "votes": 6265,
-              "percent": 14.847730773788365
+              "percent": 14.84984237597478
             },
             {
               "name": "RUDD, Van Thanh",
               "party": "Victorian Socialists",
               "votes": 2859,
-              "percent": 6.775684322787059
+              "percent": 6.7766479414065275
             },
             {
               "name": "GARCIA, Jo",
               "party": "Family First",
               "votes": 991,
-              "percent": 2.3486195046806495
+              "percent": 2.348953518689706
             },
             {
               "name": "MENDELSOHN, Emma",
               "party": "The West Party",
               "votes": 694,
-              "percent": 1.6447446379902833
+              "percent": 1.6449785489108537
             },
             {
               "name": "MANSOURI JAJAEE, Shohre",
               "party": "Animal Justice Party",
               "votes": 483,
-              "percent": 1.1446853892641309
+              "percent": 1.1448481831757094
             },
             {
               "name": "CHITTEDI, Suchithra",
               "party": "The Republican",
               "votes": 286,
-              "percent": 0.6778054271833155
+              "percent": 0.6779018227500059
             }
           ]
         },
         {
           "name": "Lowan District",
           "formal": 43882,
-          "updated": "Tuesday, 8 December 2026 15:30:06",
+          "updated": "Tuesday, 8 December 2026 15:45:07",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Lowan-District-results",
           "rows": [
             {
@@ -2502,7 +2502,7 @@
         {
           "name": "Macedon District",
           "formal": 45606,
-          "updated": "Tuesday, 8 December 2026 15:30:06",
+          "updated": "Tuesday, 8 December 2026 15:45:07",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Macedon-District-results",
           "rows": [
             {
@@ -2564,7 +2564,7 @@
         {
           "name": "Malvern District",
           "formal": 43512,
-          "updated": "Tuesday, 8 December 2026 15:30:07",
+          "updated": "Tuesday, 8 December 2026 15:45:07",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Malvern-District-results",
           "rows": [
             {
@@ -2614,7 +2614,7 @@
         {
           "name": "Melbourne District",
           "formal": 46433,
-          "updated": "Tuesday, 8 December 2026 15:30:08",
+          "updated": "Tuesday, 8 December 2026 15:45:09",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Melbourne-District-results",
           "rows": [
             {
@@ -2676,7 +2676,7 @@
         {
           "name": "Melton District",
           "formal": 46272,
-          "updated": "Tuesday, 8 December 2026 15:30:08",
+          "updated": "Tuesday, 8 December 2026 15:45:09",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Melton-District-results",
           "rows": [
             {
@@ -2749,320 +2749,320 @@
         },
         {
           "name": "Mildura District",
-          "formal": 39750,
-          "updated": "Tuesday, 8 December 2026 15:30:08",
+          "formal": 39753,
+          "updated": "Tuesday, 8 December 2026 15:45:09",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mildura-District-results",
           "rows": [
             {
               "name": "BENHAM, Jade",
               "party": "The Nationals",
-              "votes": 17162,
-              "percent": 43.174842767295594
+              "votes": 17163,
+              "percent": 43.174100067919404
             },
             {
               "name": "COOPER, Guy",
               "party": "One Nation Victoria",
-              "votes": 15470,
-              "percent": 38.91823899371069
+              "votes": 15471,
+              "percent": 38.91781752320579
             },
             {
               "name": "CLEMENTS, Katie",
               "party": "The Greens",
               "votes": 2927,
-              "percent": 7.363522012578616
+              "percent": 7.362966317007522
             },
             {
               "name": "ZIGOURAS, Stella",
               "party": "Australian Labor Party",
               "votes": 2486,
-              "percent": 6.254088050314466
+              "percent": 6.253616079289613
             },
             {
               "name": "NTAHOMVUKIYE, Joselyne",
               "party": "Family First",
               "votes": 789,
-              "percent": 1.9849056603773583
+              "percent": 1.9847558674816996
             },
             {
               "name": "FRIES, Vanessa",
               "party": "Animal Justice Party",
-              "votes": 517,
-              "percent": 1.30062893081761
+              "votes": 518,
+              "percent": 1.3030463109702413
             },
             {
               "name": "NAYEF, Renee",
               "party": "Victorian Socialists",
               "votes": 399,
-              "percent": 1.0037735849056604
+              "percent": 1.0036978341257263
             }
           ]
         },
         {
           "name": "Mill Park District",
-          "formal": 39885,
-          "updated": "Tuesday, 8 December 2026 15:30:08",
+          "formal": 39939,
+          "updated": "Tuesday, 8 December 2026 15:45:09",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mill-Park-District-results",
           "rows": [
             {
               "name": "DRYSDALE, Joel",
               "party": "Liberal",
-              "votes": 11829,
-              "percent": 29.657766077472736
+              "votes": 11837,
+              "percent": 29.637697488670224
             },
             {
               "name": "TSOUTSOULIS, Arthur",
               "party": "One Nation Victoria",
-              "votes": 10824,
-              "percent": 27.138021812711543
+              "votes": 10845,
+              "percent": 27.153909712311275
             },
             {
               "name": "NEALY, Elizabeth",
               "party": "Australian Labor Party",
-              "votes": 9272,
-              "percent": 23.24683464961765
+              "votes": 9278,
+              "percent": 23.2304264002604
             },
             {
               "name": "ZACHARIAS, Binoy",
               "party": "The Greens",
-              "votes": 4418,
-              "percent": 11.076845932054658
+              "votes": 4430,
+              "percent": 11.09191517063522
             },
             {
               "name": "LAMBOURN, Jesse",
               "party": "Victorian Socialists",
-              "votes": 1503,
-              "percent": 3.768333960135389
+              "votes": 1505,
+              "percent": 3.768246576028443
             },
             {
               "name": "VAN DER END, Kath",
               "party": "Family First",
-              "votes": 1017,
-              "percent": 2.549830763444904
+              "votes": 1018,
+              "percent": 2.548887052755452
             },
             {
               "name": "LEVENS, Eve",
               "party": "Animal Justice Party",
-              "votes": 716,
-              "percent": 1.7951610881283693
+              "votes": 718,
+              "percent": 1.7977415558727057
             },
             {
               "name": "McLINDON, Aidan",
               "party": "Independent",
-              "votes": 306,
-              "percent": 0.7672057164347499
+              "votes": 308,
+              "percent": 0.7711760434662861
             }
           ]
         },
         {
           "name": "Monbulk District",
-          "formal": 44456,
-          "updated": "Tuesday, 8 December 2026 15:30:08",
+          "formal": 44457,
+          "updated": "Tuesday, 8 December 2026 15:45:09",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Monbulk-District-results",
           "rows": [
             {
               "name": "FITZMAURICE, Clare",
               "party": "Liberal",
               "votes": 13077,
-              "percent": 29.41560194349469
+              "percent": 29.414940279371077
             },
             {
               "name": "DOWELL, Adrian",
               "party": "One Nation Victoria",
-              "votes": 9751,
-              "percent": 21.934047147741587
+              "votes": 9752,
+              "percent": 21.93580313561419
             },
             {
               "name": "DE MARTINO, Daniela",
               "party": "Australian Labor Party",
               "votes": 8946,
-              "percent": 20.123267950332913
+              "percent": 20.12281530467643
             },
             {
               "name": "BLAIR, Merran",
               "party": "The Greens",
               "votes": 8513,
-              "percent": 19.149271189490733
+              "percent": 19.14884045257215
             },
             {
               "name": "BRIGGS, Noah",
               "party": "Victorian Socialists",
               "votes": 1997,
-              "percent": 4.492082058664748
+              "percent": 4.49198101536316
             },
             {
               "name": "WORMALD, Alyssa",
               "party": "Animal Justice Party",
               "votes": 1277,
-              "percent": 2.8725031491812127
+              "percent": 2.872438536113548
             },
             {
               "name": "MANNERS, Craig",
               "party": "Family First",
               "votes": 895,
-              "percent": 2.0132265610941156
+              "percent": 2.013181276289448
             }
           ]
         },
         {
           "name": "Mordialloc District",
-          "formal": 48001,
-          "updated": "Tuesday, 8 December 2026 15:30:08",
+          "formal": 48005,
+          "updated": "Tuesday, 8 December 2026 15:45:09",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mordialloc-District-results",
           "rows": [
             {
               "name": "O'HALLORAN, Paul",
               "party": "Liberal",
-              "votes": 20615,
-              "percent": 42.947021937042976
+              "votes": 20613,
+              "percent": 42.93927715862931
             },
             {
               "name": "RICHARDSON, Tim",
               "party": "Australian Labor Party",
-              "votes": 10149,
-              "percent": 21.143309514385116
+              "votes": 10148,
+              "percent": 21.139464639100094
             },
             {
               "name": "BRESKIN, Alex",
               "party": "The Greens",
-              "votes": 6918,
-              "percent": 14.412199745838628
+              "votes": 6922,
+              "percent": 14.419331319654201
             },
             {
               "name": "TICEHURST, Nadia",
               "party": "One Nation Victoria",
-              "votes": 6683,
-              "percent": 13.922626611945585
+              "votes": 6684,
+              "percent": 13.923549630246848
             },
             {
               "name": "HOSSAIN, Mahee",
               "party": "Victorian Socialists",
-              "votes": 1530,
-              "percent": 3.187433595133435
+              "votes": 1531,
+              "percent": 3.1892511196750335
             },
             {
               "name": "THOMPSON, Renee",
               "party": "Legalise Cannabis Victoria",
               "votes": 1050,
-              "percent": 2.1874544280327495
+              "percent": 2.1872721591500883
             },
             {
               "name": "POTUCEK, Lily",
               "party": "Family First",
-              "votes": 687,
-              "percent": 1.431220182912856
+              "votes": 688,
+              "percent": 1.4331840433288199
             },
             {
               "name": "VERSTEEGEN, Rachel",
               "party": "Libertarian (formerly Liberal Democrats)",
               "votes": 369,
-              "percent": 0.7687339847086518
+              "percent": 0.7686699302156025
             }
           ]
         },
         {
           "name": "Mornington District",
-          "formal": 43634,
-          "updated": "Tuesday, 8 December 2026 15:30:08",
+          "formal": 43673,
+          "updated": "Tuesday, 8 December 2026 15:45:09",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mornington-District-results",
           "rows": [
             {
               "name": "CREWTHER, Chris",
               "party": "Liberal",
-              "votes": 22655,
-              "percent": 51.92052069487097
+              "votes": 22670,
+              "percent": 51.908501820346665
             },
             {
               "name": "BEARDS, Ashli",
               "party": "One Nation Victoria",
-              "votes": 6945,
-              "percent": 15.916487143053581
+              "votes": 6958,
+              "percent": 15.932040391088314
             },
             {
               "name": "TITCHER, Kai",
               "party": "The Greens",
-              "votes": 4635,
-              "percent": 10.622450382729065
+              "votes": 4640,
+              "percent": 10.624413253039636
             },
             {
               "name": "MACDONALD, Kerry",
               "party": "Australian Labor Party",
-              "votes": 4549,
-              "percent": 10.42535637347023
+              "votes": 4555,
+              "percent": 10.42978499301628
             },
             {
               "name": "GOFFIN, Melissa",
               "party": "Independent",
               "votes": 3153,
-              "percent": 7.226016409222166
+              "percent": 7.219563574748701
             },
             {
               "name": "MAHER, Adrian",
               "party": "Independent",
               "votes": 922,
-              "percent": 2.1130311225191365
+              "percent": 2.111144185194514
             },
             {
               "name": "BROWNLIE, Gene",
               "party": "Victorian Socialists",
               "votes": 775,
-              "percent": 1.776137874134849
+              "percent": 1.7745517825658874
             }
           ]
         },
         {
           "name": "Morwell District",
-          "formal": 46801,
-          "updated": "Tuesday, 8 December 2026 15:30:09",
+          "formal": 46805,
+          "updated": "Tuesday, 8 December 2026 15:45:09",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Morwell-District-results",
           "rows": [
             {
               "name": "MURPHY, Casey",
               "party": "One Nation Victoria",
-              "votes": 18898,
-              "percent": 40.37947907096002
+              "votes": 18895,
+              "percent": 40.3696186304882
             },
             {
               "name": "CAMERON, Martin",
               "party": "The Nationals",
-              "votes": 13783,
-              "percent": 29.450225422533705
+              "votes": 13787,
+              "percent": 29.456254673645976
             },
             {
               "name": "LUND, Tracie",
               "party": "Australian Labor Party",
-              "votes": 6697,
-              "percent": 14.309523300784171
+              "votes": 6695,
+              "percent": 14.304027347505608
             },
             {
               "name": "HINE, Rochelle",
               "party": "The Greens",
-              "votes": 4339,
-              "percent": 9.27116941945685
+              "votes": 4343,
+              "percent": 9.27892319196667
             },
             {
               "name": "CLARKE, Brendan",
               "party": "Family First",
-              "votes": 1664,
-              "percent": 3.5554795837695776
+              "votes": 1665,
+              "percent": 3.557312252964427
             },
             {
               "name": "ACREMAN, Natalie",
               "party": "Victorian Socialists",
               "votes": 1032,
-              "percent": 2.2050810880109397
+              "percent": 2.2048926396752484
             },
             {
               "name": "McPHEE, Ross",
               "party": "Labour DLP",
               "votes": 388,
-              "percent": 0.8290421144847333
+              "percent": 0.8289712637538724
             }
           ]
         },
         {
           "name": "Mulgrave District",
           "formal": 40046,
-          "updated": "Tuesday, 8 December 2026 15:30:09",
+          "updated": "Tuesday, 8 December 2026 15:45:09",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mulgrave-District-results",
           "rows": [
             {
@@ -3118,7 +3118,7 @@
         {
           "name": "Murray Plains District",
           "formal": 41319,
-          "updated": "Tuesday, 8 December 2026 15:30:09",
+          "updated": "Tuesday, 8 December 2026 15:45:09",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Murray-Plains-District-results",
           "rows": [
             {
@@ -3168,7 +3168,7 @@
         {
           "name": "Narracan District",
           "formal": 49971,
-          "updated": "Tuesday, 8 December 2026 15:30:09",
+          "updated": "Tuesday, 8 December 2026 15:45:09",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narracan-District-results",
           "rows": [
             {
@@ -3212,7 +3212,7 @@
         {
           "name": "Narre Warren North District",
           "formal": 43675,
-          "updated": "Tuesday, 8 December 2026 15:30:09",
+          "updated": "Tuesday, 8 December 2026 15:45:09",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narre-Warren-North-District-results",
           "rows": [
             {
@@ -3268,7 +3268,7 @@
         {
           "name": "Narre Warren South District",
           "formal": 47881,
-          "updated": "Tuesday, 8 December 2026 15:30:09",
+          "updated": "Tuesday, 8 December 2026 15:45:09",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narre-Warren-South-District-results",
           "rows": [
             {
@@ -3323,70 +3323,70 @@
         },
         {
           "name": "Nepean District",
-          "formal": 44355,
-          "updated": "Tuesday, 8 December 2026 15:30:09",
+          "formal": 44408,
+          "updated": "Tuesday, 8 December 2026 15:45:09",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Nepean-District-results",
           "rows": [
             {
               "name": "MARSH, Anthony",
               "party": "Liberal",
-              "votes": 20211,
-              "percent": 45.56645248562732
+              "votes": 20227,
+              "percent": 45.548099441542064
             },
             {
               "name": "HERCUS, Darren",
               "party": "One Nation Victoria",
-              "votes": 8734,
-              "percent": 19.691128395896744
+              "votes": 8751,
+              "percent": 19.70590884525311
             },
             {
               "name": "HEALY, Sianan",
               "party": "The Greens",
-              "votes": 6188,
-              "percent": 13.95107654153985
+              "votes": 6196,
+              "percent": 13.95244100162133
             },
             {
               "name": "SNOWBALL, Surbhi",
               "party": "Australian Labor Party",
-              "votes": 4129,
-              "percent": 9.30898433096607
+              "votes": 4136,
+              "percent": 9.313637182489641
             },
             {
               "name": "ROBBINS, Kim",
               "party": "Independent",
-              "votes": 3230,
-              "percent": 7.282155337616953
+              "votes": 3232,
+              "percent": 7.277967933705638
             },
             {
               "name": "CHAMPION, Tamara",
               "party": "Animal Justice Party",
-              "votes": 745,
-              "percent": 1.6796302558899787
+              "votes": 746,
+              "percent": 1.6798774995496306
             },
             {
               "name": "WILLCOCKS, Seth",
               "party": "Victorian Socialists",
-              "votes": 515,
-              "percent": 1.161086686957502
+              "votes": 517,
+              "percent": 1.1642046478112051
             },
             {
               "name": "BROWN, Mike",
               "party": "Family First",
               "votes": 460,
-              "percent": 1.0370871378649533
+              "percent": 1.0358493965051343
             },
             {
               "name": "TOSCANO, Joseph",
               "party": "Independent",
               "votes": 143,
-              "percent": 0.3223988276406268
+              "percent": 0.32201405152224827
             }
           ]
         },
         {
           "name": "Niddrie District",
           "formal": 44245,
-          "updated": "Tuesday, 8 December 2026 15:30:09",
+          "updated": "Tuesday, 8 December 2026 15:45:09",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Niddrie-District-results",
           "rows": [
             {
@@ -3460,7 +3460,7 @@
         {
           "name": "Northcote District",
           "formal": 46392,
-          "updated": "Tuesday, 8 December 2026 15:30:10",
+          "updated": "Tuesday, 8 December 2026 15:45:11",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Northcote-District-results",
           "rows": [
             {
@@ -3528,7 +3528,7 @@
         {
           "name": "Oakleigh District",
           "formal": 47624,
-          "updated": "Tuesday, 8 December 2026 15:30:11",
+          "updated": "Tuesday, 8 December 2026 15:45:11",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Oakleigh-District-results",
           "rows": [
             {
@@ -3572,7 +3572,7 @@
         {
           "name": "Ovens Valley District",
           "formal": 43382,
-          "updated": "Tuesday, 8 December 2026 15:30:11",
+          "updated": "Tuesday, 8 December 2026 15:45:11",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ovens-Valley-District-results",
           "rows": [
             {
@@ -3634,7 +3634,7 @@
         {
           "name": "Pakenham District",
           "formal": 47102,
-          "updated": "Tuesday, 8 December 2026 15:30:11",
+          "updated": "Tuesday, 8 December 2026 15:45:11",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Pakenham-District-results",
           "rows": [
             {
@@ -3702,7 +3702,7 @@
         {
           "name": "Pascoe Vale District",
           "formal": 44400,
-          "updated": "Tuesday, 8 December 2026 15:30:11",
+          "updated": "Tuesday, 8 December 2026 15:45:11",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Pascoe-Vale-District-results",
           "rows": [
             {
@@ -3770,7 +3770,7 @@
         {
           "name": "Point Cook District",
           "formal": 47299,
-          "updated": "Tuesday, 8 December 2026 15:30:11",
+          "updated": "Tuesday, 8 December 2026 15:45:11",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Point-Cook-District-results",
           "rows": [
             {
@@ -3832,7 +3832,7 @@
         {
           "name": "Polwarth District",
           "formal": 48606,
-          "updated": "Tuesday, 8 December 2026 15:30:11",
+          "updated": "Tuesday, 8 December 2026 15:45:11",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Polwarth-District-results",
           "rows": [
             {
@@ -3882,7 +3882,7 @@
         {
           "name": "Prahran District",
           "formal": 40530,
-          "updated": "Tuesday, 8 December 2026 15:30:11",
+          "updated": "Tuesday, 8 December 2026 15:45:11",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Prahran-District-results",
           "rows": [
             {
@@ -3968,7 +3968,7 @@
         {
           "name": "Preston District",
           "formal": 42700,
-          "updated": "Tuesday, 8 December 2026 15:30:11",
+          "updated": "Tuesday, 8 December 2026 15:45:11",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Preston-District-results",
           "rows": [
             {
@@ -4042,7 +4042,7 @@
         {
           "name": "Richmond District",
           "formal": 41452,
-          "updated": "Tuesday, 8 December 2026 15:30:11",
+          "updated": "Tuesday, 8 December 2026 15:45:11",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Richmond-District-results",
           "rows": [
             {
@@ -4104,7 +4104,7 @@
         {
           "name": "Ringwood District",
           "formal": 48701,
-          "updated": "Tuesday, 8 December 2026 15:30:11",
+          "updated": "Tuesday, 8 December 2026 15:45:11",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ringwood-District-results",
           "rows": [
             {
@@ -4166,7 +4166,7 @@
         {
           "name": "Ripon District",
           "formal": 45380,
-          "updated": "Tuesday, 8 December 2026 15:30:11",
+          "updated": "Tuesday, 8 December 2026 15:45:11",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ripon-District-results",
           "rows": [
             {
@@ -4246,7 +4246,7 @@
         {
           "name": "Rowville District",
           "formal": 44934,
-          "updated": "Tuesday, 8 December 2026 15:30:12",
+          "updated": "Tuesday, 8 December 2026 15:45:12",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Rowville-District-results",
           "rows": [
             {
@@ -4296,7 +4296,7 @@
         {
           "name": "Sandringham District",
           "formal": 45346,
-          "updated": "Tuesday, 8 December 2026 15:30:12",
+          "updated": "Tuesday, 8 December 2026 15:45:13",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sandringham-District-results",
           "rows": [
             {
@@ -4334,7 +4334,7 @@
         {
           "name": "Shepparton District",
           "formal": 42821,
-          "updated": "Tuesday, 8 December 2026 15:30:13",
+          "updated": "Tuesday, 8 December 2026 15:45:13",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Shepparton-District-results",
           "rows": [
             {
@@ -4395,64 +4395,64 @@
         },
         {
           "name": "South Barwon District",
-          "formal": 53292,
-          "updated": "Tuesday, 8 December 2026 15:30:13",
+          "formal": 53297,
+          "updated": "Tuesday, 8 December 2026 15:45:13",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/South-Barwon-District-results",
           "rows": [
             {
               "name": "PETTIT, Libby",
               "party": "Liberal",
-              "votes": 18187,
-              "percent": 34.127073481948514
+              "votes": 18185,
+              "percent": 34.12011933129445
             },
             {
               "name": "GEARD, Josh",
               "party": "One Nation Victoria",
               "votes": 10410,
-              "percent": 19.53388876379194
+              "percent": 19.532056213295306
             },
             {
               "name": "SCHERRER, Izzy",
               "party": "The Greens",
-              "votes": 9884,
-              "percent": 18.546873827216093
+              "votes": 9887,
+              "percent": 18.550762707094208
             },
             {
               "name": "THISTLETON, Rebecca",
               "party": "Australian Labor Party",
-              "votes": 9162,
-              "percent": 17.19207385723936
+              "votes": 9165,
+              "percent": 17.196089836200912
             },
             {
               "name": "NELSON, Ron",
               "party": "Independent",
-              "votes": 2907,
-              "percent": 5.4548525106957895
+              "votes": 2908,
+              "percent": 5.456217047863857
             },
             {
               "name": "GORMAN, Madilyn",
               "party": "Victorian Socialists",
               "votes": 1261,
-              "percent": 2.3662088118291678
+              "percent": 2.365986828526934
             },
             {
               "name": "BARRON, Alan",
               "party": "Family First",
               "votes": 1078,
-              "percent": 2.0228176837048712
+              "percent": 2.022627915267276
             },
             {
               "name": "HEDLEY, Freya",
               "party": "Socialist Alliance",
               "votes": 403,
-              "percent": 0.75621106357427
+              "percent": 0.7561401204570614
             }
           ]
         },
         {
           "name": "South-West Coast District",
           "formal": 48647,
-          "updated": "Tuesday, 8 December 2026 15:30:13",
+          "updated": "Tuesday, 8 December 2026 15:45:13",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/South-West-Coast-District-results",
           "rows": [
             {
@@ -4496,7 +4496,7 @@
         {
           "name": "St Albans District",
           "formal": 35799,
-          "updated": "Tuesday, 8 December 2026 15:30:13",
+          "updated": "Tuesday, 8 December 2026 15:45:13",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/St-Albans-District-results",
           "rows": [
             {
@@ -4557,82 +4557,82 @@
         },
         {
           "name": "Sunbury District",
-          "formal": 42168,
-          "updated": "Tuesday, 8 December 2026 15:30:13",
+          "formal": 42169,
+          "updated": "Tuesday, 8 December 2026 15:45:13",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sunbury-District-results",
           "rows": [
             {
               "name": "DABROWSKI, Elita",
               "party": "One Nation Victoria",
               "votes": 12925,
-              "percent": 30.651204704989567
+              "percent": 30.650477839170954
             },
             {
               "name": "COTTOM, Simmone",
               "party": "Liberal",
-              "votes": 12701,
-              "percent": 30.119996205653578
+              "votes": 12702,
+              "percent": 30.12165334724561
             },
             {
               "name": "BULL, Josh",
               "party": "Australian Labor Party",
               "votes": 7236,
-              "percent": 17.15993170176437
+              "percent": 17.15952476938035
             },
             {
               "name": "GRANGER-BROWN, Lauren",
               "party": "The Greens",
               "votes": 4013,
-              "percent": 9.516695124264846
+              "percent": 9.516469444378572
             },
             {
               "name": "BREMNER, Adam",
               "party": "Victorian Socialists",
               "votes": 2592,
-              "percent": 6.146841206602162
+              "percent": 6.1466954397780365
             },
             {
               "name": "BATRES, Elmer",
               "party": "Family First",
               "votes": 806,
-              "percent": 1.9114020110036045
+              "percent": 1.9113566838198675
             },
             {
               "name": "MOHR, Rohanna",
               "party": "Animal Justice Party",
               "votes": 735,
-              "percent": 1.743027888446215
+              "percent": 1.7429865541037255
             },
             {
               "name": "MEDCRAFT, Steve Jack",
               "party": "Independent",
               "votes": 449,
-              "percent": 1.0647884651868715
+              "percent": 1.0647632146837724
             },
             {
               "name": "STAFFORD, John",
               "party": "Labour DLP",
               "votes": 378,
-              "percent": 0.8964143426294822
+              "percent": 0.8963930849676301
             },
             {
               "name": "VINE, Geoff",
               "party": "The West Party",
               "votes": 277,
-              "percent": 0.6568962246253083
+              "percent": 0.6568806469207237
             },
             {
               "name": "BETHI, Bhasker Reddy",
               "party": "The Republican",
               "votes": 56,
-              "percent": 0.13280212483399734
+              "percent": 0.13279897555076003
             }
           ]
         },
         {
           "name": "Sydenham District",
           "formal": 52277,
-          "updated": "Tuesday, 8 December 2026 15:30:13",
+          "updated": "Tuesday, 8 December 2026 15:45:13",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sydenham-District-results",
           "rows": [
             {
@@ -4712,7 +4712,7 @@
         {
           "name": "Tarneit District",
           "formal": 48717,
-          "updated": "Tuesday, 8 December 2026 15:30:13",
+          "updated": "Tuesday, 8 December 2026 15:45:13",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Tarneit-District-results",
           "rows": [
             {
@@ -4792,7 +4792,7 @@
         {
           "name": "Thomastown District",
           "formal": 43454,
-          "updated": "Tuesday, 8 December 2026 15:30:13",
+          "updated": "Tuesday, 8 December 2026 15:45:13",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Thomastown-District-results",
           "rows": [
             {
@@ -4836,7 +4836,7 @@
         {
           "name": "Warrandyte District",
           "formal": 47112,
-          "updated": "Tuesday, 8 December 2026 15:30:13",
+          "updated": "Tuesday, 8 December 2026 15:45:14",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Warrandyte-District-results",
           "rows": [
             {
@@ -4879,58 +4879,58 @@
         },
         {
           "name": "Wendouree District",
-          "formal": 45991,
-          "updated": "Tuesday, 8 December 2026 15:30:14",
+          "formal": 46035,
+          "updated": "Tuesday, 8 December 2026 15:45:14",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Wendouree-District-results",
           "rows": [
             {
               "name": "RONAN, Gav",
               "party": "Liberal",
-              "votes": 12934,
-              "percent": 28.122893609619275
+              "votes": 12950,
+              "percent": 28.130770066253934
             },
             {
               "name": "ADDISON, Juliana",
               "party": "Australian Labor Party",
-              "votes": 11126,
-              "percent": 24.191689678415344
+              "votes": 11138,
+              "percent": 24.194634517215164
             },
             {
               "name": "ROBINSON, Stuart",
               "party": "One Nation Victoria",
-              "votes": 10688,
-              "percent": 23.239329434019698
+              "votes": 10695,
+              "percent": 23.232323232323232
             },
             {
               "name": "BURNS, Ellen",
               "party": "The Greens",
-              "votes": 7406,
-              "percent": 16.10315061642495
+              "votes": 7412,
+              "percent": 16.10079287498642
             },
             {
               "name": "MEAGHER, Chris",
               "party": "Victorian Socialists",
               "votes": 1471,
-              "percent": 3.198451871018243
+              "percent": 3.195394808298034
             },
             {
               "name": "BYRNE, Ruth",
               "party": "Family First",
-              "votes": 1262,
-              "percent": 2.7440151333956644
+              "votes": 1265,
+              "percent": 2.7479091995221028
             },
             {
               "name": "COLLINS, Melissa",
               "party": "Animal Justice Party",
               "votes": 1104,
-              "percent": 2.4004696571068256
+              "percent": 2.398175301401108
             }
           ]
         },
         {
           "name": "Werribee District",
           "formal": 51651,
-          "updated": "Tuesday, 8 December 2026 15:30:15",
+          "updated": "Tuesday, 8 December 2026 15:45:15",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Werribee-District-results",
           "rows": [
             {
@@ -4997,119 +4997,119 @@
         },
         {
           "name": "Williamstown District",
-          "formal": 42837,
-          "updated": "Tuesday, 8 December 2026 15:30:15",
+          "formal": 42843,
+          "updated": "Tuesday, 8 December 2026 15:45:15",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Williamstown-District-results",
           "rows": [
             {
               "name": "LINDEMANN, Paul",
               "party": "Liberal",
-              "votes": 9327,
-              "percent": 21.773233419707264
+              "votes": 9329,
+              "percent": 21.77485236794809
             },
             {
               "name": "HORNE, Melissa",
               "party": "Australian Labor Party",
               "votes": 9029,
-              "percent": 21.077573126035904
+              "percent": 21.074621291692925
             },
             {
               "name": "HOCKING, Ben",
               "party": "The Greens",
-              "votes": 7345,
-              "percent": 17.146392137638024
+              "votes": 7347,
+              "percent": 17.14865905748897
             },
             {
               "name": "LOUGHNAN, Catherine",
               "party": "One Nation Victoria",
-              "votes": 6809,
-              "percent": 15.895137381235847
+              "votes": 6810,
+              "percent": 15.895245430992228
             },
             {
               "name": "GANNON, Gill",
               "party": "The West Party",
-              "votes": 3351,
-              "percent": 7.822676658029273
+              "votes": 3352,
+              "percent": 7.823915225357701
             },
             {
               "name": "BRIFFA, Tony",
               "party": "Independent",
               "votes": 3255,
-              "percent": 7.598571328524406
+              "percent": 7.597507177368532
             },
             {
               "name": "MARTIN, Oskar",
               "party": "Victorian Socialists",
               "votes": 3051,
-              "percent": 7.122347503326563
+              "percent": 7.12135004551502
             },
             {
               "name": "O'REGAN, Bruce",
               "party": "Family First",
               "votes": 603,
-              "percent": 1.4076616009524476
+              "percent": 1.40746446327288
             },
             {
               "name": "YARRA, Sagar Reddy",
               "party": "The Republican",
               "votes": 67,
-              "percent": 0.15640684455027196
+              "percent": 0.15638494036365336
             }
           ]
         },
         {
           "name": "Yan Yean District",
-          "formal": 49700,
-          "updated": "Tuesday, 8 December 2026 15:30:15",
+          "formal": 49703,
+          "updated": "Tuesday, 8 December 2026 15:45:15",
           "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Yan-Yean-District-results",
           "rows": [
             {
               "name": "DOW, Amanda",
               "party": "Liberal",
-              "votes": 17508,
-              "percent": 35.227364185110666
+              "votes": 17511,
+              "percent": 35.23127376617106
             },
             {
               "name": "JOHNSON, Jeremy",
               "party": "One Nation Victoria",
-              "votes": 14461,
-              "percent": 29.096579476861166
+              "votes": 14462,
+              "percent": 29.0968352010945
             },
             {
               "name": "KATHAGE, Lauren",
               "party": "Australian Labor Party",
-              "votes": 9394,
-              "percent": 18.901408450704224
+              "votes": 9393,
+              "percent": 18.898255638492646
             },
             {
               "name": "MOHAMMED, Gufran",
               "party": "The Greens",
               "votes": 4921,
-              "percent": 9.901408450704226
+              "percent": 9.900810816248516
             },
             {
               "name": "BELL, Andrew",
               "party": "Victorian Socialists",
               "votes": 1104,
-              "percent": 2.221327967806841
+              "percent": 2.2211938917167977
             },
             {
               "name": "HALL, James",
               "party": "Family First",
               "votes": 1071,
-              "percent": 2.1549295774647885
+              "percent": 2.1547995090839587
             },
             {
               "name": "OKATAN, Sinan",
               "party": "Animal Justice Party",
               "votes": 998,
-              "percent": 2.0080482897384306
+              "percent": 2.007927086896163
             },
             {
               "name": "CHEERS, Troy",
               "party": "Libertarian (formerly Liberal Democrats)",
               "votes": 243,
-              "percent": 0.48893360160965793
+              "percent": 0.4889040902963604
             }
           ]
         }
@@ -5119,162 +5119,162 @@
       "contests": [
         {
           "name": "Eastern Victoria Region",
-          "formal": 465547,
-          "updated": "Tuesday, 8 December 2026 15:30:04",
+          "formal": 465628,
+          "updated": "Tuesday, 8 December 2026 15:45:04",
           "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Eastern-Victoria-Region-results",
           "rows": [
             {
               "name": "Liberal / The Nationals",
               "party": "Liberal / The Nationals",
-              "votes": 166695,
-              "percent": 35.80626660680876
+              "votes": 166712,
+              "percent": 35.80368878160248
             },
             {
               "name": "One Nation Victoria",
               "party": "One Nation Victoria",
-              "votes": 142088,
-              "percent": 30.520656346190613
+              "votes": 142117,
+              "percent": 30.52157516300566
             },
             {
               "name": "Australian Labor Party",
               "party": "Australian Labor Party",
-              "votes": 54991,
-              "percent": 11.812126380365463
+              "votes": 55002,
+              "percent": 11.812433960157035
             },
             {
               "name": "The Greens",
               "party": "The Greens",
-              "votes": 53114,
-              "percent": 11.408944746717301
+              "votes": 53129,
+              "percent": 11.410181518293573
             },
             {
               "name": "Legalise Cannabis Victoria",
               "party": "Legalise Cannabis Victoria",
-              "votes": 11584,
-              "percent": 2.488255750762007
+              "votes": 11588,
+              "percent": 2.4886819521162815
             },
             {
               "name": "Victorian Socialists",
               "party": "Victorian Socialists",
               "votes": 10518,
-              "percent": 2.259277795797202
+              "percent": 2.2588847749705776
             },
             {
               "name": "Animal Justice Party",
               "party": "Animal Justice Party",
-              "votes": 7709,
-              "percent": 1.65590155236743
+              "votes": 7710,
+              "percent": 1.6558282577508225
             },
             {
               "name": "Shooters, Fishers and Farmers Party Victoria",
               "party": "Shooters, Fishers and Farmers Party Victoria",
-              "votes": 6051,
-              "percent": 1.2997613559962797
+              "votes": 6054,
+              "percent": 1.3001795424673774
             },
             {
               "name": "Labour DLP",
               "party": "Labour DLP",
               "votes": 5206,
-              "percent": 1.1182544404753978
+              "percent": 1.1180599104864828
             },
             {
               "name": "Affordable Housing Now – Sustainable Australia Party",
               "party": "Affordable Housing Now – Sustainable Australia Party",
-              "votes": 4134,
-              "percent": 0.887987679009853
+              "votes": 4135,
+              "percent": 0.8880479696238199
             },
             {
               "name": "Group J",
               "party": "Group J",
               "votes": 3457,
-              "percent": 0.7425673455096908
+              "percent": 0.7424381695258876
             }
           ]
         },
         {
           "name": "North-Eastern Metropolitan Region",
-          "formal": 455629,
-          "updated": "Tuesday, 8 December 2026 15:30:10",
+          "formal": 456241,
+          "updated": "Tuesday, 8 December 2026 15:45:11",
           "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/North-Eastern-Metropolitan-Region-results",
           "rows": [
             {
               "name": "Liberal",
               "party": "Liberal",
-              "votes": 185535,
-              "percent": 40.72063016182025
+              "votes": 185774,
+              "percent": 40.71839225321705
             },
             {
               "name": "Australian Labor Party",
               "party": "Australian Labor Party",
-              "votes": 84215,
-              "percent": 18.483239653314428
-            },
-            {
-              "name": "One Nation Victoria",
-              "party": "One Nation Victoria",
-              "votes": 68152,
-              "percent": 14.957783635370006
+              "votes": 84287,
+              "percent": 18.47422743681519
             },
             {
               "name": "The Greens",
               "party": "The Greens",
-              "votes": 68120,
-              "percent": 14.950760377412326
+              "votes": 68267,
+              "percent": 14.962925296060634
+            },
+            {
+              "name": "One Nation Victoria",
+              "party": "One Nation Victoria",
+              "votes": 68235,
+              "percent": 14.955911459075358
             },
             {
               "name": "Victorian Socialists",
               "party": "Victorian Socialists",
-              "votes": 15145,
-              "percent": 3.323976305283465
+              "votes": 15177,
+              "percent": 3.326531372673653
             },
             {
               "name": "Legalise Cannabis Victoria",
               "party": "Legalise Cannabis Victoria",
-              "votes": 11549,
-              "percent": 2.5347376922891214
+              "votes": 11562,
+              "percent": 2.5341869757430833
             },
             {
               "name": "Family First",
               "party": "Family First",
-              "votes": 8397,
-              "percent": 1.8429467834575937
+              "votes": 8405,
+              "percent": 1.8422281206642979
             },
             {
               "name": "Affordable Housing Now – Sustainable Australia Party",
               "party": "Affordable Housing Now – Sustainable Australia Party",
-              "votes": 4609,
-              "percent": 1.0115686227171667
+              "votes": 4616,
+              "percent": 1.011745985126282
             },
             {
               "name": "Labour DLP",
               "party": "Labour DLP",
-              "votes": 3465,
-              "percent": 0.7604871507300895
+              "votes": 3478,
+              "percent": 0.7623164073373503
             },
             {
               "name": "Australian Democrats",
               "party": "Australian Democrats",
-              "votes": 2496,
-              "percent": 0.5478141206990775
+              "votes": 2493,
+              "percent": 0.5464217376342766
             },
             {
               "name": "Libertarian (formerly Liberal Democrats)",
               "party": "Libertarian (formerly Liberal Democrats)",
-              "votes": 2281,
-              "percent": 0.5006266062959117
+              "votes": 2283,
+              "percent": 0.500393432418393
             },
             {
               "name": "Group J",
               "party": "Group J",
-              "votes": 1665,
-              "percent": 0.36542889061056255
+              "votes": 1664,
+              "percent": 0.3647195232344309
             }
           ]
         },
         {
           "name": "Northern Metropolitan Region",
           "formal": 437743,
-          "updated": "Tuesday, 8 December 2026 15:30:11",
+          "updated": "Tuesday, 8 December 2026 15:45:11",
           "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Metropolitan-Region-results",
           "rows": [
             {
@@ -5365,100 +5365,100 @@
         },
         {
           "name": "Northern Victoria Region",
-          "formal": 450826,
-          "updated": "Tuesday, 8 December 2026 15:30:11",
+          "formal": 449902,
+          "updated": "Tuesday, 8 December 2026 15:45:11",
           "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Victoria-Region-results",
           "rows": [
             {
               "name": "Liberal / The Nationals",
               "party": "Liberal / The Nationals",
-              "votes": 149753,
-              "percent": 33.2174719293031
+              "votes": 149279,
+              "percent": 33.18033705118004
             },
             {
               "name": "One Nation Victoria",
               "party": "One Nation Victoria",
-              "votes": 142918,
-              "percent": 31.701365937190847
+              "votes": 142640,
+              "percent": 31.704682353045776
             },
             {
               "name": "Australian Labor Party",
               "party": "Australian Labor Party",
-              "votes": 55490,
-              "percent": 12.308518142254439
+              "votes": 55388,
+              "percent": 12.311125534005184
             },
             {
               "name": "The Greens",
               "party": "The Greens",
-              "votes": 44096,
-              "percent": 9.78115725357455
+              "votes": 44058,
+              "percent": 9.792799320740961
             },
             {
               "name": "Animal Justice Party",
               "party": "Animal Justice Party",
-              "votes": 12928,
-              "percent": 2.867625203515325
+              "votes": 12919,
+              "percent": 2.8715142408791245
             },
             {
               "name": "Legalise Cannabis Victoria",
               "party": "Legalise Cannabis Victoria",
-              "votes": 8988,
-              "percent": 1.9936738342509082
+              "votes": 8990,
+              "percent": 1.998212944152282
             },
             {
               "name": "Shooters, Fishers and Farmers Party Victoria",
               "party": "Shooters, Fishers and Farmers Party Victoria",
-              "votes": 8766,
-              "percent": 1.9444308890791568
+              "votes": 8758,
+              "percent": 1.9466461584967392
             },
             {
               "name": "Family First",
               "party": "Family First",
-              "votes": 7753,
-              "percent": 1.7197322248494986
+              "votes": 7750,
+              "percent": 1.7225973656485192
             },
             {
               "name": "Victorian Socialists",
               "party": "Victorian Socialists",
-              "votes": 7388,
-              "percent": 1.6387697249049524
+              "votes": 7389,
+              "percent": 1.6423576690034718
             },
             {
               "name": "Affordable Housing Now – Sustainable Australia Party",
               "party": "Affordable Housing Now – Sustainable Australia Party",
-              "votes": 4561,
-              "percent": 1.0116985267043161
+              "votes": 4554,
+              "percent": 1.0122204391178522
             },
             {
               "name": "Group B",
               "party": "Group B",
-              "votes": 2818,
-              "percent": 0.6250748625855651
+              "votes": 2812,
+              "percent": 0.6250250054456303
             },
             {
               "name": "Citizens Party",
               "party": "Citizens Party",
-              "votes": 2787,
-              "percent": 0.6181985954669873
+              "votes": 2786,
+              "percent": 0.6192459691221645
             },
             {
               "name": "Labour DLP",
               "party": "Labour DLP",
               "votes": 2401,
-              "percent": 0.5325779790872753
+              "percent": 0.5336717774093025
             },
             {
               "name": "McHUGH, Nick",
               "party": "McHUGH, Nick",
-              "votes": 179,
-              "percent": 0.03970489723307884
+              "votes": 178,
+              "percent": 0.03956417175295953
             }
           ]
         },
         {
           "name": "South-Eastern Metropolitan Region",
           "formal": 418463,
-          "updated": "Tuesday, 8 December 2026 15:30:13",
+          "updated": "Tuesday, 8 December 2026 15:45:13",
           "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/South-Eastern-Metropolitan-Region-results",
           "rows": [
             {
@@ -5543,265 +5543,265 @@
         },
         {
           "name": "Southern Metropolitan Region",
-          "formal": 446244,
-          "updated": "Tuesday, 8 December 2026 15:30:13",
+          "formal": 446593,
+          "updated": "Tuesday, 8 December 2026 15:45:13",
           "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Southern-Metropolitan-Region-results",
           "rows": [
             {
               "name": "Liberal",
               "party": "Liberal",
-              "votes": 215072,
-              "percent": 48.19605417663879
+              "votes": 215200,
+              "percent": 48.18705174510124
             },
             {
               "name": "The Greens",
               "party": "The Greens",
-              "votes": 79057,
-              "percent": 17.716092541300274
+              "votes": 79176,
+              "percent": 17.728894093727398
             },
             {
               "name": "Australian Labor Party",
               "party": "Australian Labor Party",
-              "votes": 70784,
-              "percent": 15.862174057242227
+              "votes": 70814,
+              "percent": 15.856495735490702
             },
             {
               "name": "One Nation Victoria",
               "party": "One Nation Victoria",
-              "votes": 41791,
-              "percent": 9.365055888706626
+              "votes": 41832,
+              "percent": 9.366917976770797
             },
             {
               "name": "Victorian Socialists",
               "party": "Victorian Socialists",
-              "votes": 13330,
-              "percent": 2.987155009367073
+              "votes": 13342,
+              "percent": 2.9875076411855983
             },
             {
               "name": "Legalise Cannabis Victoria",
               "party": "Legalise Cannabis Victoria",
-              "votes": 8338,
-              "percent": 1.8684845062342574
+              "votes": 8363,
+              "percent": 1.8726222757633908
             },
             {
               "name": "Group J",
               "party": "Group J",
-              "votes": 6061,
-              "percent": 1.3582255447692295
+              "votes": 6060,
+              "percent": 1.3569402117811968
             },
             {
               "name": "Family First",
               "party": "Family First",
-              "votes": 4046,
-              "percent": 0.906678857306765
+              "votes": 4041,
+              "percent": 0.9048507253808278
             },
             {
               "name": "Affordable Housing Now – Sustainable Australia Party",
               "party": "Affordable Housing Now – Sustainable Australia Party",
-              "votes": 3314,
-              "percent": 0.7426430383377705
+              "votes": 3317,
+              "percent": 0.7427344360525131
             },
             {
               "name": "Australian Democrats",
               "party": "Australian Democrats",
-              "votes": 3177,
-              "percent": 0.7119423454433
+              "votes": 3173,
+              "percent": 0.7104903122082075
             },
             {
               "name": "Labour DLP",
               "party": "Labour DLP",
-              "votes": 1274,
-              "percent": 0.2854940346536872
+              "votes": 1275,
+              "percent": 0.28549484653812307
             }
           ]
         },
         {
           "name": "Western Metropolitan Region",
-          "formal": 449322,
-          "updated": "Tuesday, 8 December 2026 15:30:15",
+          "formal": 449220,
+          "updated": "Tuesday, 8 December 2026 15:45:15",
           "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Metropolitan-Region-results",
           "rows": [
             {
               "name": "Liberal",
               "party": "Liberal",
-              "votes": 130834,
-              "percent": 29.118093483070044
+              "votes": 130819,
+              "percent": 29.12136592315569
             },
             {
               "name": "Australian Labor Party",
               "party": "Australian Labor Party",
-              "votes": 92489,
-              "percent": 20.584124525396042
+              "votes": 92472,
+              "percent": 20.5850140243088
             },
             {
               "name": "One Nation Victoria",
               "party": "One Nation Victoria",
-              "votes": 90255,
-              "percent": 20.086930976003845
+              "votes": 90245,
+              "percent": 20.089265838564625
             },
             {
               "name": "The Greens",
               "party": "The Greens",
-              "votes": 56645,
-              "percent": 12.606771980895662
+              "votes": 56635,
+              "percent": 12.607408396776634
             },
             {
               "name": "Victorian Socialists",
               "party": "Victorian Socialists",
-              "votes": 24207,
-              "percent": 5.387450425307463
+              "votes": 24210,
+              "percent": 5.389341525310538
             },
             {
               "name": "Legalise Cannabis Victoria",
               "party": "Legalise Cannabis Victoria",
-              "votes": 13969,
-              "percent": 3.1089063077258627
+              "votes": 13959,
+              "percent": 3.107386135969013
             },
             {
               "name": "Labour DLP",
               "party": "Labour DLP",
-              "votes": 13920,
-              "percent": 3.0980009881554875
+              "votes": 13913,
+              "percent": 3.097146164462847
             },
             {
               "name": "Family First",
               "party": "Family First",
-              "votes": 11173,
-              "percent": 2.486635419587734
+              "votes": 11169,
+              "percent": 2.486309603312408
             },
             {
               "name": "The West Party",
               "party": "The West Party",
-              "votes": 9346,
-              "percent": 2.0800227898923267
+              "votes": 9320,
+              "percent": 2.0747072703797693
             },
             {
               "name": "Affordable Housing Now – Sustainable Australia Party",
               "party": "Affordable Housing Now – Sustainable Australia Party",
               "votes": 3410,
-              "percent": 0.7589212190811935
+              "percent": 0.759093539913628
             },
             {
               "name": "Australian Democrats",
               "party": "Australian Democrats",
-              "votes": 1676,
-              "percent": 0.3730064408152728
+              "votes": 1674,
+              "percent": 0.37264591959396287
             },
             {
               "name": "The Republican",
               "party": "The Republican",
-              "votes": 1209,
-              "percent": 0.2690720685833322
+              "votes": 1205,
+              "percent": 0.26824273184631137
             },
             {
               "name": "RAIZADA, Rakesh",
               "party": "RAIZADA, Rakesh",
               "votes": 189,
-              "percent": 0.04206337548573184
+              "percent": 0.042072926405770004
             }
           ]
         },
         {
           "name": "Western Victoria Region",
-          "formal": 469376,
-          "updated": "Tuesday, 8 December 2026 15:30:15",
+          "formal": 469350,
+          "updated": "Tuesday, 8 December 2026 15:45:15",
           "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Victoria-Region-results",
           "rows": [
             {
               "name": "Liberal / The Nationals",
               "party": "Liberal / The Nationals",
-              "votes": 149066,
-              "percent": 31.758334469593674
+              "votes": 149048,
+              "percent": 31.756258655587516
             },
             {
               "name": "One Nation Victoria",
               "party": "One Nation Victoria",
-              "votes": 120641,
-              "percent": 25.702421938914643
+              "votes": 120626,
+              "percent": 25.700649834878025
             },
             {
               "name": "Australian Labor Party",
               "party": "Australian Labor Party",
-              "votes": 76259,
-              "percent": 16.246889487319336
+              "votes": 76254,
+              "percent": 16.246724193032918
             },
             {
               "name": "The Greens",
               "party": "The Greens",
-              "votes": 71394,
-              "percent": 15.210407008453778
+              "votes": 71399,
+              "percent": 15.212314903590071
             },
             {
               "name": "Legalise Cannabis Victoria",
               "party": "Legalise Cannabis Victoria",
-              "votes": 13038,
-              "percent": 2.7777304335969455
+              "votes": 13037,
+              "percent": 2.7776712474699052
             },
             {
               "name": "Victorian Socialists",
               "party": "Victorian Socialists",
-              "votes": 7409,
-              "percent": 1.5784786610308152
+              "votes": 7411,
+              "percent": 1.578992223287525
             },
             {
               "name": "Family First",
               "party": "Family First",
-              "votes": 7375,
-              "percent": 1.5712350013635124
+              "votes": 7368,
+              "percent": 1.5698306168104827
             },
             {
               "name": "Affordable Housing Now – Sustainable Australia Party",
               "party": "Affordable Housing Now – Sustainable Australia Party",
-              "votes": 6135,
-              "percent": 1.307054472320698
+              "votes": 6136,
+              "percent": 1.3073399382124213
             },
             {
               "name": "Shooters, Fishers and Farmers Party Victoria",
               "party": "Shooters, Fishers and Farmers Party Victoria",
               "votes": 5544,
-              "percent": 1.1811426233978728
+              "percent": 1.181208053691275
             },
             {
               "name": "Group H",
               "party": "Group H",
-              "votes": 3396,
-              "percent": 0.7235137714753205
+              "votes": 3407,
+              "percent": 0.7258975178438266
             },
             {
               "name": "Libertarian (formerly Liberal Democrats)",
               "party": "Libertarian (formerly Liberal Democrats)",
-              "votes": 2481,
-              "percent": 0.5285741068993728
+              "votes": 2477,
+              "percent": 0.5277511452008097
             },
             {
               "name": "Labour DLP",
               "party": "Labour DLP",
               "votes": 2387,
-              "percent": 0.5085475184074175
+              "percent": 0.5085756897837435
             },
             {
               "name": "Australian Democrats",
               "party": "Australian Democrats",
-              "votes": 2245,
-              "percent": 0.47829458685574044
+              "votes": 2252,
+              "percent": 0.47981250665814423
             },
             {
               "name": "Socialist Alliance",
               "party": "Socialist Alliance",
-              "votes": 1421,
-              "percent": 0.3027423643305154
+              "votes": 1419,
+              "percent": 0.30233301374240973
             },
             {
               "name": "The Republican",
               "party": "The Republican",
               "votes": 345,
-              "percent": 0.07350184074175076
+              "percent": 0.07350591243208693
             },
             {
               "name": "FISHER, Eve",
               "party": "FISHER, Eve",
               "votes": 240,
-              "percent": 0.051131715298609215
+              "percent": 0.05113454777884308
             }
           ]
         }
