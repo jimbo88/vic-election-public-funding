@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:47:43.347473+00:00",
+  "generatedAt": "2026-12-22T02:15:06.317372+00:00",
   "sample": false,
   "source": "VEC public results pages",
   "houses": {
@@ -4447,7 +4447,8 @@
               "votes": 418,
               "percent": 0.7695139911634757
             }
-          ]
+          ],
+          "stale": true
         },
         {
           "name": "South-West Coast District",
